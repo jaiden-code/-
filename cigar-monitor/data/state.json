@@ -629,7 +629,7 @@
           "id": "cohcigars:1544:1739",
           "name": "Quintero Y Hermano - Petit Quintero (25 盒)",
           "price": "$ 156.00",
-          "stock": "30",
+          "stock": "29",
           "url": "https://cn.cohcigars.com/cigars-quintero-y-hermano"
         },
         "cohcigars:154:227": {
@@ -769,7 +769,7 @@
           "id": "cohcigars:1730:21528",
           "name": "Vegueros - Mananitas (4 盒)",
           "price": "$ 60.00",
-          "stock": "2",
+          "stock": "1",
           "url": "https://cn.cohcigars.com/cigars-vegueros"
         },
         "cohcigars:1731:1963": {
@@ -3198,7 +3198,7 @@
           "id": "cohcigars:3495:3797",
           "name": "Singles 6 Stick Min - 1 x Montecristo No.4 (1 盒)",
           "price": "$ 23.00",
-          "stock": "190",
+          "stock": "189",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:3496:3799": {
@@ -3576,7 +3576,7 @@
           "id": "cohcigars:4571:4872",
           "name": "Singles 6 Stick Min - 1 x Quai Dorsay 50 (1 盒)",
           "price": "$ 29.00",
-          "stock": "22",
+          "stock": "21",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:4573:4874": {
@@ -4178,7 +4178,7 @@
           "id": "cohcigars:7226:7734",
           "name": "Singles 6 Stick Min - 1 x Quintero y Hermano Brevas (1 盒)",
           "price": "$ 12.00",
-          "stock": "426",
+          "stock": "423",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:7231:7739": {
@@ -4213,7 +4213,7 @@
           "id": "cohcigars:7240:7748",
           "name": "Singles 6 Stick Min - 1 x Vegueros Mananitas (1 盒)",
           "price": "$ 19.00",
-          "stock": "124",
+          "stock": "123",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:7246:7755": {
@@ -4728,7 +4728,7 @@
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         }
       },
-      "last_checked": "2026-11-28T13:10:56+00:00",
+      "last_checked": "2026-11-28T13:38:07+00:00",
       "last_count": 511,
       "last_error": null,
       "previous": {
@@ -5163,7 +5163,7 @@
           "id": "cohcigars:1544:1739",
           "name": "Quintero Y Hermano - Petit Quintero (25 盒)",
           "price": "$ 156.00",
-          "stock": "30",
+          "stock": "29",
           "url": "https://cn.cohcigars.com/cigars-quintero-y-hermano"
         },
         "cohcigars:154:227": {
@@ -5289,7 +5289,7 @@
           "id": "cohcigars:1730:21528",
           "name": "Vegueros - Mananitas (4 盒)",
           "price": "$ 60.00",
-          "stock": "2",
+          "stock": "1",
           "url": "https://cn.cohcigars.com/cigars-vegueros"
         },
         "cohcigars:1731:1963": {
@@ -7158,7 +7158,7 @@
           "id": "cohcigars:3495:3797",
           "name": "Singles 6 Stick Min - 1 x Montecristo No.4 (1 盒)",
           "price": "$ 23.00",
-          "stock": "190",
+          "stock": "189",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:3496:3799": {
@@ -7347,7 +7347,7 @@
           "id": "cohcigars:4571:4872",
           "name": "Singles 6 Stick Min - 1 x Quai Dorsay 50 (1 盒)",
           "price": "$ 29.00",
-          "stock": "22",
+          "stock": "21",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:4573:4874": {
@@ -7886,7 +7886,7 @@
           "id": "cohcigars:7226:7734",
           "name": "Singles 6 Stick Min - 1 x Quintero y Hermano Brevas (1 盒)",
           "price": "$ 12.00",
-          "stock": "426",
+          "stock": "423",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:7231:7739": {
@@ -7921,7 +7921,7 @@
           "id": "cohcigars:7240:7748",
           "name": "Singles 6 Stick Min - 1 x Vegueros Mananitas (1 盒)",
           "price": "$ 19.00",
-          "stock": "124",
+          "stock": "123",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:7246:7755": {
@@ -9544,7 +9544,7 @@
           "url": "https://www.ihavanas.com/details.php?ptype=cigars&pid=Partagas"
         }
       },
-      "last_checked": "2026-11-28T13:10:38+00:00",
+      "last_checked": "2026-11-28T13:37:49+00:00",
       "last_count": 180,
       "last_error": null,
       "previous": {
