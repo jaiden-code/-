@@ -979,7 +979,7 @@
           "id": "cohcigars:1950:23681",
           "name": "Montecristo - Mini Filter Aroma – 20 x 5 (20x5 盒)",
           "price": "$ 125.00",
-          "stock": "423",
+          "stock": "409",
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         },
         "cohcigars:1951:23690": {
@@ -1266,7 +1266,7 @@
           "id": "cohcigars:214:2408",
           "name": "Romeo Y Julieta - Exhibicion No.4 (10 盒)",
           "price": "$ 129.00",
-          "stock": "10",
+          "stock": "9",
           "url": "https://cn.cohcigars.com/cigars-romeo-y-julieta"
         },
         "cohcigars:214:307": {
@@ -2239,7 +2239,7 @@
           "id": "cohcigars:263:24306",
           "name": "Jose L. Piedra - Petit Cetros (5x2 盒)",
           "price": "$ 59.00",
-          "stock": "90",
+          "stock": "89",
           "url": "https://cn.cohcigars.com/cigars-jose-l.-piedra"
         },
         "cohcigars:26428:27330": {
@@ -2365,7 +2365,7 @@
           "id": "cohcigars:268:384",
           "name": "Quintero Y Hermano - Brevas (25 盒)",
           "price": "$ 203.00",
-          "stock": "94",
+          "stock": "93",
           "url": "https://cn.cohcigars.com/cigars-quintero-y-hermano"
         },
         "cohcigars:26976:27880": {
@@ -3660,7 +3660,7 @@
           "id": "cohcigars:4634:26412",
           "name": "Vegueros - Centrofinos (4x2 盒)",
           "price": "$ 170.00",
-          "stock": "33",
+          "stock": "32",
           "url": "https://cn.cohcigars.com/cigars-vegueros"
         },
         "cohcigars:4634:4944": {
@@ -3821,7 +3821,7 @@
           "id": "cohcigars:48:76",
           "name": "Cohiba - Siglo IV (25 盒)",
           "price": "$ 2050.00",
-          "stock": "3",
+          "stock": "2",
           "url": "https://cn.cohcigars.com/cigars-cohiba"
         },
         "cohcigars:4994:5408": {
@@ -3870,7 +3870,7 @@
           "id": "cohcigars:5381:5818",
           "name": "Saint Luis Rey - Herfing RE Medio Oriente 2017 (10 盒)",
           "price": "$ 455.00",
-          "stock": "83",
+          "stock": "82",
           "url": "https://cn.cohcigars.com/cigars-saint-luis-rey"
         },
         "cohcigars:53:86": {
@@ -4283,7 +4283,7 @@
           "id": "cohcigars:780:858",
           "name": "Romeo Y Julieta - Sport Largos (25 盒)",
           "price": "$ 825.00",
-          "stock": "12",
+          "stock": "11",
           "url": "https://cn.cohcigars.com/cigars-romeo-y-julieta"
         },
         "cohcigars:8139:8689": {
@@ -4423,7 +4423,7 @@
           "id": "cohcigars:8963:15587",
           "name": "Vegueros - Centrogordos (4x4 盒)",
           "price": "$ 265.00",
-          "stock": "18",
+          "stock": "17",
           "url": "https://cn.cohcigars.com/cigars-vegueros"
         },
         "cohcigars:8963:22877": {
@@ -4493,7 +4493,7 @@
           "id": "cohcigars:911:28370",
           "name": "Montecristo - Master A/T (3x2 盒)",
           "price": "$ 155.00",
-          "stock": "19",
+          "stock": "18",
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         },
         "cohcigars:913:956": {
@@ -4598,7 +4598,7 @@
           "id": "cohcigars:933:980",
           "name": "H.Upmann - Half Corona (25 盒)",
           "price": "$ 340.00",
-          "stock": "12",
+          "stock": "9",
           "url": "https://cn.cohcigars.com/cigars-h.upmann"
         },
         "cohcigars:9341:9985": {
@@ -4728,8 +4728,8 @@
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         }
       },
-      "last_checked": "2026-12-08T05:27:06+00:00",
-      "last_count": 505,
+      "last_checked": "2026-12-08T18:41:38+00:00",
+      "last_count": 503,
       "last_error": null,
       "previous": {
         "cohcigars:1011:1082": {
@@ -4751,13 +4751,6 @@
           "name": "Hoyo de Monterrey - Epicure No.1 (3 盒)",
           "price": "$ 120.00",
           "stock": "46",
-          "url": "https://cn.cohcigars.com/cigars-hoyo-de-monterrey"
-        },
-        "cohcigars:102:147": {
-          "id": "cohcigars:102:147",
-          "name": "Hoyo de Monterrey - Epicure No.2 (25 盒)",
-          "price": "$ 735.00",
-          "stock": "1",
           "url": "https://cn.cohcigars.com/cigars-hoyo-de-monterrey"
         },
         "cohcigars:102:148": {
@@ -5436,7 +5429,7 @@
           "id": "cohcigars:1950:23681",
           "name": "Montecristo - Mini Filter Aroma – 20 x 5 (20x5 盒)",
           "price": "$ 125.00",
-          "stock": "423",
+          "stock": "409",
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         },
         "cohcigars:1951:23690": {
@@ -5674,7 +5667,7 @@
           "id": "cohcigars:214:2408",
           "name": "Romeo Y Julieta - Exhibicion No.4 (10 盒)",
           "price": "$ 129.00",
-          "stock": "10",
+          "stock": "9",
           "url": "https://cn.cohcigars.com/cigars-romeo-y-julieta"
         },
         "cohcigars:214:307": {
@@ -6416,7 +6409,7 @@
           "id": "cohcigars:263:24306",
           "name": "Jose L. Piedra - Petit Cetros (5x2 盒)",
           "price": "$ 59.00",
-          "stock": "90",
+          "stock": "89",
           "url": "https://cn.cohcigars.com/cigars-jose-l.-piedra"
         },
         "cohcigars:26428:27330": {
@@ -6479,7 +6472,7 @@
           "id": "cohcigars:268:384",
           "name": "Quintero Y Hermano - Brevas (25 盒)",
           "price": "$ 203.00",
-          "stock": "94",
+          "stock": "93",
           "url": "https://cn.cohcigars.com/cigars-quintero-y-hermano"
         },
         "cohcigars:26976:27880": {
@@ -6747,13 +6740,6 @@
           "price": "$ 1530.00",
           "stock": "20",
           "url": "https://cn.cohcigars.com/cigars-vintage"
-        },
-        "cohcigars:293:17329": {
-          "id": "cohcigars:293:17329",
-          "name": "Cohiba - Siglo II A/T (3 盒)",
-          "price": "$ 109.00",
-          "stock": "1",
-          "url": "https://cn.cohcigars.com/cigars-cohiba"
         },
         "cohcigars:293:412": {
           "id": "cohcigars:293:412",
@@ -7417,7 +7403,7 @@
           "id": "cohcigars:4634:26412",
           "name": "Vegueros - Centrofinos (4x2 盒)",
           "price": "$ 170.00",
-          "stock": "33",
+          "stock": "32",
           "url": "https://cn.cohcigars.com/cigars-vegueros"
         },
         "cohcigars:463:723": {
@@ -7550,7 +7536,7 @@
           "id": "cohcigars:48:76",
           "name": "Cohiba - Siglo IV (25 盒)",
           "price": "$ 2050.00",
-          "stock": "3",
+          "stock": "2",
           "url": "https://cn.cohcigars.com/cigars-cohiba"
         },
         "cohcigars:4994:5408": {
@@ -7599,7 +7585,7 @@
           "id": "cohcigars:5381:5818",
           "name": "Saint Luis Rey - Herfing RE Medio Oriente 2017 (10 盒)",
           "price": "$ 455.00",
-          "stock": "83",
+          "stock": "82",
           "url": "https://cn.cohcigars.com/cigars-saint-luis-rey"
         },
         "cohcigars:53:86": {
@@ -7956,7 +7942,7 @@
           "id": "cohcigars:780:858",
           "name": "Romeo Y Julieta - Sport Largos (25 盒)",
           "price": "$ 825.00",
-          "stock": "12",
+          "stock": "11",
           "url": "https://cn.cohcigars.com/cigars-romeo-y-julieta"
         },
         "cohcigars:8139:8689": {
@@ -8068,7 +8054,7 @@
           "id": "cohcigars:8963:15587",
           "name": "Vegueros - Centrogordos (4x4 盒)",
           "price": "$ 265.00",
-          "stock": "18",
+          "stock": "17",
           "url": "https://cn.cohcigars.com/cigars-vegueros"
         },
         "cohcigars:908:17330": {
@@ -8117,7 +8103,7 @@
           "id": "cohcigars:911:28370",
           "name": "Montecristo - Master A/T (3x2 盒)",
           "price": "$ 155.00",
-          "stock": "19",
+          "stock": "18",
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         },
         "cohcigars:914:957": {
@@ -8187,7 +8173,7 @@
           "id": "cohcigars:933:980",
           "name": "H.Upmann - Half Corona (25 盒)",
           "price": "$ 340.00",
-          "stock": "12",
+          "stock": "9",
           "url": "https://cn.cohcigars.com/cigars-h.upmann"
         },
         "cohcigars:9344:9988": {
@@ -9502,7 +9488,7 @@
           "url": "https://www.ihavanas.com/details.php?ptype=cigars&pid=Partagas"
         }
       },
-      "last_checked": "2026-12-08T05:26:50+00:00",
+      "last_checked": "2026-12-08T18:41:19+00:00",
       "last_count": 180,
       "last_error": null,
       "previous": {
