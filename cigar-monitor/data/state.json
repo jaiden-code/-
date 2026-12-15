@@ -34,7 +34,7 @@
           "id": "cohcigars:102:147",
           "name": "Hoyo de Monterrey - Epicure No.2 (25 盒)",
           "price": "$ 735.00",
-          "stock": "1",
+          "stock": "10",
           "url": "https://cn.cohcigars.com/cigars-hoyo-de-monterrey"
         },
         "cohcigars:102:148": {
@@ -83,7 +83,7 @@
           "id": "cohcigars:10801:11453",
           "name": "Quai Dorsay - No.52 (10 盒)",
           "price": "$ 370.00",
-          "stock": "49",
+          "stock": "20",
           "url": "https://cn.cohcigars.com/cigars-quai-dorsay"
         },
         "cohcigars:1081:1151": {
@@ -377,7 +377,7 @@
           "id": "cohcigars:122:5796",
           "name": "Jose L. Piedra - Brevas (12 盒)",
           "price": "$ 88.00",
-          "stock": "1",
+          "stock": "50",
           "url": "https://cn.cohcigars.com/cigars-jose-l.-piedra"
         },
         "cohcigars:1231:1420": {
@@ -393,6 +393,13 @@
           "price": "$ 425.00",
           "stock": "1",
           "url": "https://cn.cohcigars.com/cigars-montecristo"
+        },
+        "cohcigars:123:183": {
+          "id": "cohcigars:123:183",
+          "name": "Jose L. Piedra - Cazadores (5x5 盒)",
+          "price": "$ 207.00",
+          "stock": "20",
+          "url": "https://cn.cohcigars.com/cigars-jose-l.-piedra"
         },
         "cohcigars:1242:1402": {
           "id": "cohcigars:1242:1402",
@@ -454,7 +461,7 @@
           "id": "cohcigars:12:19",
           "name": "Montecristo - No.2 (25 盒)",
           "price": "$ 980.00",
-          "stock": "1",
+          "stock": "20",
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         },
         "cohcigars:12:27": {
@@ -487,9 +494,9 @@
         },
         "cohcigars:132:912": {
           "id": "cohcigars:132:912",
-          "name": "Partagas - Linea Maestra Sampler (10 盒)",
-          "price": "$ 415.00",
-          "stock": "23",
+          "name": "Partagas - Lusitanias (10 盒)",
+          "price": "$ 570.00",
+          "stock": "40",
           "url": "https://cn.cohcigars.com/cigars-partagas"
         },
         "cohcigars:133:198": {
@@ -592,9 +599,9 @@
         },
         "cohcigars:148:220": {
           "id": "cohcigars:148:220",
-          "name": "Partagas - Linea Maestra Sampler (10 盒)",
+          "name": "Partagas - Lusitanias (10 盒)",
           "price": "$ 135.00",
-          "stock": "174",
+          "stock": "173",
           "url": "https://cn.cohcigars.com/cigars-partagas"
         },
         "cohcigars:14964:15628": {
@@ -615,7 +622,7 @@
           "id": "cohcigars:14:24",
           "name": "Montecristo - No.4 (25 盒)",
           "price": "$ 495.00",
-          "stock": "22",
+          "stock": "21",
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         },
         "cohcigars:14:26712": {
@@ -648,9 +655,9 @@
         },
         "cohcigars:1554:1749": {
           "id": "cohcigars:1554:1749",
-          "name": "Vegueros - Centrogordos (16 盒)",
+          "name": "Vegueros - Entretiempos (16 盒)",
           "price": "$ 199.00",
-          "stock": "26",
+          "stock": "25",
           "url": "https://cn.cohcigars.com/cigars-vegueros"
         },
         "cohcigars:1556:17327": {
@@ -727,7 +734,7 @@
           "id": "cohcigars:1665:1881",
           "name": "Vegueros - Entretiempos (16 盒)",
           "price": "$ 286.00",
-          "stock": "1",
+          "stock": "20",
           "url": "https://cn.cohcigars.com/cigars-vegueros"
         },
         "cohcigars:1679:1902": {
@@ -1560,7 +1567,7 @@
           "id": "cohcigars:23333:24160",
           "name": "Singles 6 Stick Min - 1 x Partagas Linea Maestra Origen (1 盒)",
           "price": "$ 62.00",
-          "stock": "190",
+          "stock": "189",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:23334:24161": {
@@ -1644,7 +1651,7 @@
           "id": "cohcigars:23345:24172",
           "name": "Singles 6 Stick Min - 1 x Romeo Y Julieta Linea d'Oro Hidalgos (1 盒)",
           "price": "$ 55.00",
-          "stock": "195",
+          "stock": "194",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:23346:24173": {
@@ -1728,7 +1735,7 @@
           "id": "cohcigars:2374:2644",
           "name": "H.Upmann - Magnum 54 (25 盒)",
           "price": "$ 805.00",
-          "stock": "6",
+          "stock": "5",
           "url": "https://cn.cohcigars.com/cigars-h.upmann"
         },
         "cohcigars:2374:2695": {
@@ -1896,7 +1903,7 @@
           "id": "cohcigars:24445:25290",
           "name": "Cohiba - Panetelas (5 盒)",
           "price": "$ 105.00",
-          "stock": "30",
+          "stock": "29",
           "url": "https://cn.cohcigars.com/cigars-cohiba"
         },
         "cohcigars:24446:25292": {
@@ -1994,7 +2001,7 @@
           "id": "cohcigars:25142:26026",
           "name": "Trinidad - Villa LCDH (12 盒)",
           "price": "$ 1290.00",
-          "stock": "3",
+          "stock": "10",
           "url": "https://cn.cohcigars.com/cigars-trinidad"
         },
         "cohcigars:25144:26028": {
@@ -2008,7 +2015,7 @@
           "id": "cohcigars:251:355",
           "name": "Trinidad - Fundadores (24 盒)",
           "price": "$ 605.00",
-          "stock": "130",
+          "stock": "129",
           "url": "https://cn.cohcigars.com/cigars-trinidad"
         },
         "cohcigars:251:356": {
@@ -2083,7 +2090,7 @@
         },
         "cohcigars:2586:5280": {
           "id": "cohcigars:2586:5280",
-          "name": "Jose L. Piedra - Brevas (20x5 盒)",
+          "name": "Jose L. Piedra - Conservas (20x5 盒)",
           "price": "$ 75.00",
           "stock": "1171",
           "url": "https://cn.cohcigars.com/cigars-jose-l.-piedra"
@@ -2101,6 +2108,13 @@
           "price": "$ 1030.00",
           "stock": "6",
           "url": "https://cn.cohcigars.com/cigars-hoyo-de-monterrey"
+        },
+        "cohcigars:259:20142": {
+          "id": "cohcigars:259:20142",
+          "name": "Jose L. Piedra - Conservas (12 盒)",
+          "price": "$ 99.00",
+          "stock": "50",
+          "url": "https://cn.cohcigars.com/cigars-jose-l.-piedra"
         },
         "cohcigars:259:369": {
           "id": "cohcigars:259:369",
@@ -2179,6 +2193,13 @@
           "stock": "1",
           "url": "https://cn.cohcigars.com/cigars-jose-l.-piedra"
         },
+        "cohcigars:262:6237": {
+          "id": "cohcigars:262:6237",
+          "name": "Jose L. Piedra - Petit Cazadores (12 盒)",
+          "price": "$ 90.00",
+          "stock": "50",
+          "url": "https://cn.cohcigars.com/cigars-jose-l.-piedra"
+        },
         "cohcigars:26311:27219": {
           "id": "cohcigars:26311:27219",
           "name": "Partagas - 5 Pack- Cedros Year of Snake (5 盒)",
@@ -2239,7 +2260,7 @@
           "id": "cohcigars:263:24306",
           "name": "Jose L. Piedra - Petit Cetros (5x2 盒)",
           "price": "$ 59.00",
-          "stock": "86",
+          "stock": "85",
           "url": "https://cn.cohcigars.com/cigars-jose-l.-piedra"
         },
         "cohcigars:26428:27330": {
@@ -2428,7 +2449,7 @@
           "id": "cohcigars:271:387",
           "name": "Quintero Y Hermano - Panetelas (25 盒)",
           "price": "$ 150.00",
-          "stock": "9",
+          "stock": "8",
           "url": "https://cn.cohcigars.com/cigars-quintero-y-hermano"
         },
         "cohcigars:27373:28278": {
@@ -2743,7 +2764,7 @@
           "id": "cohcigars:3033:3341",
           "name": "Singles 6 Stick Min - 1 x Bolivar Belicosos Finos (1 盒)",
           "price": "$ 32.00",
-          "stock": "69",
+          "stock": "63",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:3035:3343": {
@@ -2918,14 +2939,14 @@
           "id": "cohcigars:3068:3376",
           "name": "Singles 6 Stick Min - 1 x Juan Lopez Seleccion No.1 (1 盒)",
           "price": "$ 25.00",
-          "stock": "188",
+          "stock": "187",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:3069:3377": {
           "id": "cohcigars:3069:3377",
           "name": "Singles 6 Stick Min - 1 x Partagas Serie D No.4 (1 盒)",
           "price": "$ 31.00",
-          "stock": "162",
+          "stock": "161",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:3070:3378": {
@@ -3219,7 +3240,7 @@
           "id": "cohcigars:3499:3802",
           "name": "Singles 6 Stick Min - 1 x Juan Lopez Seleccion No.2 (1 盒)",
           "price": "$ 26.00",
-          "stock": "175",
+          "stock": "169",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:3508:3811": {
@@ -3576,7 +3597,7 @@
           "id": "cohcigars:4571:4872",
           "name": "Singles 6 Stick Min - 1 x Quai Dorsay 50 (1 盒)",
           "price": "$ 29.00",
-          "stock": "7",
+          "stock": "4",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:4573:4874": {
@@ -3632,7 +3653,7 @@
           "id": "cohcigars:4619:4926",
           "name": "Singles 6 Stick Min - 1 x Hoyo de Monterrey Le Hoyo De Rio Seco (1 盒)",
           "price": "$ 34.00",
-          "stock": "180",
+          "stock": "179",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:462:722": {
@@ -3668,6 +3689,13 @@
           "name": "Vegueros - Centrofinos (16 盒)",
           "price": "$ 312.00",
           "stock": "1",
+          "url": "https://cn.cohcigars.com/cigars-vegueros"
+        },
+        "cohcigars:4634:5086": {
+          "id": "cohcigars:4634:5086",
+          "name": "Vegueros - Centrofinos (4x4 盒)",
+          "price": "$ 248.00",
+          "stock": "20",
           "url": "https://cn.cohcigars.com/cigars-vegueros"
         },
         "cohcigars:463:723": {
@@ -3716,7 +3744,7 @@
           "id": "cohcigars:4726:5081",
           "name": "Punch - Short de Punch (10 盒)",
           "price": "$ 330.00",
-          "stock": "71",
+          "stock": "70",
           "url": "https://cn.cohcigars.com/cigars-punch"
         },
         "cohcigars:4727:24053": {
@@ -3821,7 +3849,7 @@
           "id": "cohcigars:48:76",
           "name": "Cohiba - Siglo IV (25 盒)",
           "price": "$ 2050.00",
-          "stock": "2",
+          "stock": "1",
           "url": "https://cn.cohcigars.com/cigars-cohiba"
         },
         "cohcigars:4994:5408": {
@@ -3877,7 +3905,7 @@
           "id": "cohcigars:53:86",
           "name": "Cohiba - Exquisitos (25 盒)",
           "price": "$ 750.00",
-          "stock": "47",
+          "stock": "46",
           "url": "https://cn.cohcigars.com/cigars-cohiba"
         },
         "cohcigars:54:5459": {
@@ -3928,6 +3956,13 @@
           "price": "$ 219.00",
           "stock": "46",
           "url": "https://cn.cohcigars.com/cigars-la-flor-de-cano"
+        },
+        "cohcigars:5774:6238": {
+          "id": "cohcigars:5774:6238",
+          "name": "Jose L. Piedra - Petit Caballeros (12 盒)",
+          "price": "$ 99.00",
+          "stock": "100",
+          "url": "https://cn.cohcigars.com/cigars-jose-l.-piedra"
         },
         "cohcigars:577:730": {
           "id": "cohcigars:577:730",
@@ -3982,7 +4017,7 @@
           "id": "cohcigars:642:21493",
           "name": "Cohiba - Siglo I A/T (3x2 盒)",
           "price": "$ 165.00",
-          "stock": "68",
+          "stock": "66",
           "url": "https://cn.cohcigars.com/cigars-cohiba"
         },
         "cohcigars:642:756": {
@@ -3996,7 +4031,7 @@
           "id": "cohcigars:66:104",
           "name": "Diplomaticos - No.2 (25 盒)",
           "price": "$ 665.00",
-          "stock": "3",
+          "stock": "1",
           "url": "https://cn.cohcigars.com/cigars-diplomaticos"
         },
         "cohcigars:683:789": {
@@ -4276,14 +4311,14 @@
           "id": "cohcigars:77:117",
           "name": "H.Upmann - Upmann No.2 (25 盒)",
           "price": "$ 986.00",
-          "stock": "4",
+          "stock": "2",
           "url": "https://cn.cohcigars.com/cigars-h.upmann"
         },
         "cohcigars:780:858": {
           "id": "cohcigars:780:858",
           "name": "Romeo Y Julieta - Sport Largos (25 盒)",
           "price": "$ 825.00",
-          "stock": "7",
+          "stock": "6",
           "url": "https://cn.cohcigars.com/cigars-romeo-y-julieta"
         },
         "cohcigars:8139:8689": {
@@ -4416,7 +4451,7 @@
           "id": "cohcigars:8959:9602",
           "name": "Rafael Gonzalez - Coronas de Lonsdales (10 盒)",
           "price": "$ 195.00",
-          "stock": "3",
+          "stock": "19",
           "url": "https://cn.cohcigars.com/cigars-rafael-gonzalez"
         },
         "cohcigars:8963:15587": {
@@ -4500,7 +4535,7 @@
           "id": "cohcigars:913:956",
           "name": "Rafael Gonzalez - Panetelas Extra (25 盒)",
           "price": "$ 180.00",
-          "stock": "1",
+          "stock": "20",
           "url": "https://cn.cohcigars.com/cigars-rafael-gonzalez"
         },
         "cohcigars:914:957": {
@@ -4519,9 +4554,9 @@
         },
         "cohcigars:9240:9885": {
           "id": "cohcigars:9240:9885",
-          "name": "La Gloria Cubana - Glorias LCDH (10 盒)",
-          "price": "$ 305.00",
-          "stock": "6",
+          "name": "La Gloria Cubana - Turquinos (10 盒)",
+          "price": "$ 345.00",
+          "stock": "20",
           "url": "https://cn.cohcigars.com/cigars-la-gloria-cubana"
         },
         "cohcigars:9247:9892": {
@@ -4715,9 +4750,9 @@
         },
         "cohcigars:970:1027": {
           "id": "cohcigars:970:1027",
-          "name": "Quintero Y Hermano - Brevas (25 盒)",
-          "price": "$ 179.00",
-          "stock": "17",
+          "name": "Quintero Y Hermano - Favoritos (25 盒)",
+          "price": "$ 255.00",
+          "stock": "50",
           "url": "https://cn.cohcigars.com/cigars-quintero-y-hermano"
         },
         "cohcigars:9:19938": {
@@ -4728,8 +4763,8 @@
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         }
       },
-      "last_checked": "2026-12-14T14:24:04+00:00",
-      "last_count": 500,
+      "last_checked": "2026-12-15T07:58:09+00:00",
+      "last_count": 516,
       "last_error": null,
       "previous": {
         "cohcigars:1011:1082": {
@@ -4753,6 +4788,13 @@
           "stock": "46",
           "url": "https://cn.cohcigars.com/cigars-hoyo-de-monterrey"
         },
+        "cohcigars:102:147": {
+          "id": "cohcigars:102:147",
+          "name": "Hoyo de Monterrey - Epicure No.2 (25 盒)",
+          "price": "$ 735.00",
+          "stock": "10",
+          "url": "https://cn.cohcigars.com/cigars-hoyo-de-monterrey"
+        },
         "cohcigars:102:148": {
           "id": "cohcigars:102:148",
           "name": "Hoyo de Monterrey - Epicure No.2 (50 盒)",
@@ -4773,6 +4815,13 @@
           "price": "$ 305.00",
           "stock": "27",
           "url": "https://cn.cohcigars.com/cigars-hoyo-de-monterrey"
+        },
+        "cohcigars:10801:11453": {
+          "id": "cohcigars:10801:11453",
+          "name": "Quai Dorsay - No.52 (10 盒)",
+          "price": "$ 370.00",
+          "stock": "20",
+          "url": "https://cn.cohcigars.com/cigars-quai-dorsay"
         },
         "cohcigars:1081:1151": {
           "id": "cohcigars:1081:1151",
@@ -4970,6 +5019,20 @@
           "stock": "346",
           "url": "https://cn.cohcigars.com/cigars-jose-l.-piedra"
         },
+        "cohcigars:122:5796": {
+          "id": "cohcigars:122:5796",
+          "name": "Jose L. Piedra - Brevas (12 盒)",
+          "price": "$ 88.00",
+          "stock": "50",
+          "url": "https://cn.cohcigars.com/cigars-jose-l.-piedra"
+        },
+        "cohcigars:123:183": {
+          "id": "cohcigars:123:183",
+          "name": "Jose L. Piedra - Cazadores (5x5 盒)",
+          "price": "$ 207.00",
+          "stock": "20",
+          "url": "https://cn.cohcigars.com/cigars-jose-l.-piedra"
+        },
         "cohcigars:1242:1402": {
           "id": "cohcigars:1242:1402",
           "name": "Romeo Y Julieta - Petit Churchills A/T (15 盒)",
@@ -5019,6 +5082,13 @@
           "stock": "98",
           "url": "https://cn.cohcigars.com/cigars-partagas"
         },
+        "cohcigars:12:19": {
+          "id": "cohcigars:12:19",
+          "name": "Montecristo - No.2 (25 盒)",
+          "price": "$ 980.00",
+          "stock": "20",
+          "url": "https://cn.cohcigars.com/cigars-montecristo"
+        },
         "cohcigars:13022:13682": {
           "id": "cohcigars:13022:13682",
           "name": "Partagas - Linea Maestra Sampler (3 盒)",
@@ -5039,6 +5109,13 @@
           "price": "$ 420.00",
           "stock": "17",
           "url": "https://cn.cohcigars.com/cigars-montecristo"
+        },
+        "cohcigars:132:912": {
+          "id": "cohcigars:132:912",
+          "name": "Partagas - Lusitanias (10 盒)",
+          "price": "$ 570.00",
+          "stock": "40",
+          "url": "https://cn.cohcigars.com/cigars-partagas"
         },
         "cohcigars:136:203": {
           "id": "cohcigars:136:203",
@@ -5105,9 +5182,9 @@
         },
         "cohcigars:148:220": {
           "id": "cohcigars:148:220",
-          "name": "Partagas - Linea Maestra Sampler (10 盒)",
+          "name": "Partagas - Lusitanias (10 盒)",
           "price": "$ 135.00",
-          "stock": "174",
+          "stock": "173",
           "url": "https://cn.cohcigars.com/cigars-partagas"
         },
         "cohcigars:14964:15628": {
@@ -5128,7 +5205,7 @@
           "id": "cohcigars:14:24",
           "name": "Montecristo - No.4 (25 盒)",
           "price": "$ 495.00",
-          "stock": "22",
+          "stock": "21",
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         },
         "cohcigars:14:26712": {
@@ -5161,9 +5238,9 @@
         },
         "cohcigars:1554:1749": {
           "id": "cohcigars:1554:1749",
-          "name": "Vegueros - Centrogordos (16 盒)",
+          "name": "Vegueros - Entretiempos (16 盒)",
           "price": "$ 199.00",
-          "stock": "26",
+          "stock": "25",
           "url": "https://cn.cohcigars.com/cigars-vegueros"
         },
         "cohcigars:1556:17327": {
@@ -5228,6 +5305,13 @@
           "price": "$ 620.00",
           "stock": "8",
           "url": "https://cn.cohcigars.com/cigars-punch"
+        },
+        "cohcigars:1665:1881": {
+          "id": "cohcigars:1665:1881",
+          "name": "Vegueros - Entretiempos (16 盒)",
+          "price": "$ 286.00",
+          "stock": "20",
+          "url": "https://cn.cohcigars.com/cigars-vegueros"
         },
         "cohcigars:1679:1902": {
           "id": "cohcigars:1679:1902",
@@ -5926,7 +6010,7 @@
           "id": "cohcigars:23333:24160",
           "name": "Singles 6 Stick Min - 1 x Partagas Linea Maestra Origen (1 盒)",
           "price": "$ 62.00",
-          "stock": "190",
+          "stock": "189",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:23334:24161": {
@@ -6003,7 +6087,7 @@
           "id": "cohcigars:23345:24172",
           "name": "Singles 6 Stick Min - 1 x Romeo Y Julieta Linea d'Oro Hidalgos (1 盒)",
           "price": "$ 55.00",
-          "stock": "195",
+          "stock": "194",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:23347:24174": {
@@ -6045,7 +6129,7 @@
           "id": "cohcigars:2374:2644",
           "name": "H.Upmann - Magnum 54 (25 盒)",
           "price": "$ 805.00",
-          "stock": "6",
+          "stock": "5",
           "url": "https://cn.cohcigars.com/cigars-h.upmann"
         },
         "cohcigars:2375:2647": {
@@ -6185,7 +6269,7 @@
           "id": "cohcigars:24445:25290",
           "name": "Cohiba - Panetelas (5 盒)",
           "price": "$ 105.00",
-          "stock": "30",
+          "stock": "29",
           "url": "https://cn.cohcigars.com/cigars-cohiba"
         },
         "cohcigars:24446:25292": {
@@ -6258,6 +6342,13 @@
           "stock": "40",
           "url": "https://cn.cohcigars.com/cigars-cohiba"
         },
+        "cohcigars:25142:26026": {
+          "id": "cohcigars:25142:26026",
+          "name": "Trinidad - Villa LCDH (12 盒)",
+          "price": "$ 1290.00",
+          "stock": "10",
+          "url": "https://cn.cohcigars.com/cigars-trinidad"
+        },
         "cohcigars:25144:26028": {
           "id": "cohcigars:25144:26028",
           "name": "Romeo Y Julieta - Short Churchills Reserva Cosecha 2019 (20 盒)",
@@ -6269,7 +6360,7 @@
           "id": "cohcigars:251:355",
           "name": "Trinidad - Fundadores (24 盒)",
           "price": "$ 605.00",
-          "stock": "130",
+          "stock": "129",
           "url": "https://cn.cohcigars.com/cigars-trinidad"
         },
         "cohcigars:251:356": {
@@ -6330,7 +6421,7 @@
         },
         "cohcigars:2586:5280": {
           "id": "cohcigars:2586:5280",
-          "name": "Jose L. Piedra - Brevas (20x5 盒)",
+          "name": "Jose L. Piedra - Conservas (20x5 盒)",
           "price": "$ 75.00",
           "stock": "1171",
           "url": "https://cn.cohcigars.com/cigars-jose-l.-piedra"
@@ -6349,12 +6440,26 @@
           "stock": "6",
           "url": "https://cn.cohcigars.com/cigars-hoyo-de-monterrey"
         },
+        "cohcigars:259:20142": {
+          "id": "cohcigars:259:20142",
+          "name": "Jose L. Piedra - Conservas (12 盒)",
+          "price": "$ 99.00",
+          "stock": "50",
+          "url": "https://cn.cohcigars.com/cigars-jose-l.-piedra"
+        },
         "cohcigars:26206:27104": {
           "id": "cohcigars:26206:27104",
           "name": "Hoyo de Monterrey - 5 Pack- Epicure No.1 (5 盒)",
           "price": "$ 175.00",
           "stock": "27",
           "url": "https://cn.cohcigars.com/cigars-hoyo-de-monterrey"
+        },
+        "cohcigars:262:6237": {
+          "id": "cohcigars:262:6237",
+          "name": "Jose L. Piedra - Petit Cazadores (12 盒)",
+          "price": "$ 90.00",
+          "stock": "50",
+          "url": "https://cn.cohcigars.com/cigars-jose-l.-piedra"
         },
         "cohcigars:26311:27219": {
           "id": "cohcigars:26311:27219",
@@ -6395,7 +6500,7 @@
           "id": "cohcigars:263:24306",
           "name": "Jose L. Piedra - Petit Cetros (5x2 盒)",
           "price": "$ 59.00",
-          "stock": "86",
+          "stock": "85",
           "url": "https://cn.cohcigars.com/cigars-jose-l.-piedra"
         },
         "cohcigars:26428:27330": {
@@ -6521,7 +6626,7 @@
           "id": "cohcigars:271:387",
           "name": "Quintero Y Hermano - Panetelas (25 盒)",
           "price": "$ 150.00",
-          "stock": "9",
+          "stock": "8",
           "url": "https://cn.cohcigars.com/cigars-quintero-y-hermano"
         },
         "cohcigars:27373:28278": {
@@ -6780,7 +6885,7 @@
           "id": "cohcigars:3033:3341",
           "name": "Singles 6 Stick Min - 1 x Bolivar Belicosos Finos (1 盒)",
           "price": "$ 32.00",
-          "stock": "69",
+          "stock": "63",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:3035:3343": {
@@ -6941,14 +7046,14 @@
           "id": "cohcigars:3068:3376",
           "name": "Singles 6 Stick Min - 1 x Juan Lopez Seleccion No.1 (1 盒)",
           "price": "$ 25.00",
-          "stock": "188",
+          "stock": "187",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:3069:3377": {
           "id": "cohcigars:3069:3377",
           "name": "Singles 6 Stick Min - 1 x Partagas Serie D No.4 (1 盒)",
           "price": "$ 31.00",
-          "stock": "162",
+          "stock": "161",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:3070:3378": {
@@ -7137,7 +7242,7 @@
           "id": "cohcigars:3499:3802",
           "name": "Singles 6 Stick Min - 1 x Juan Lopez Seleccion No.2 (1 盒)",
           "price": "$ 26.00",
-          "stock": "175",
+          "stock": "169",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:3508:3811": {
@@ -7305,7 +7410,7 @@
           "id": "cohcigars:4571:4872",
           "name": "Singles 6 Stick Min - 1 x Quai Dorsay 50 (1 盒)",
           "price": "$ 29.00",
-          "stock": "7",
+          "stock": "4",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:4573:4874": {
@@ -7354,7 +7459,7 @@
           "id": "cohcigars:4619:4926",
           "name": "Singles 6 Stick Min - 1 x Hoyo de Monterrey Le Hoyo De Rio Seco (1 盒)",
           "price": "$ 34.00",
-          "stock": "180",
+          "stock": "179",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:462:722": {
@@ -7383,6 +7488,13 @@
           "name": "Vegueros - Centrofinos (4x2 盒)",
           "price": "$ 170.00",
           "stock": "32",
+          "url": "https://cn.cohcigars.com/cigars-vegueros"
+        },
+        "cohcigars:4634:5086": {
+          "id": "cohcigars:4634:5086",
+          "name": "Vegueros - Centrofinos (4x4 盒)",
+          "price": "$ 248.00",
+          "stock": "20",
           "url": "https://cn.cohcigars.com/cigars-vegueros"
         },
         "cohcigars:463:723": {
@@ -7424,7 +7536,7 @@
           "id": "cohcigars:4726:5081",
           "name": "Punch - Short de Punch (10 盒)",
           "price": "$ 330.00",
-          "stock": "71",
+          "stock": "70",
           "url": "https://cn.cohcigars.com/cigars-punch"
         },
         "cohcigars:4727:24053": {
@@ -7515,7 +7627,7 @@
           "id": "cohcigars:48:76",
           "name": "Cohiba - Siglo IV (25 盒)",
           "price": "$ 2050.00",
-          "stock": "2",
+          "stock": "1",
           "url": "https://cn.cohcigars.com/cigars-cohiba"
         },
         "cohcigars:4994:5408": {
@@ -7571,7 +7683,7 @@
           "id": "cohcigars:53:86",
           "name": "Cohiba - Exquisitos (25 盒)",
           "price": "$ 750.00",
-          "stock": "47",
+          "stock": "46",
           "url": "https://cn.cohcigars.com/cigars-cohiba"
         },
         "cohcigars:54:5459": {
@@ -7601,6 +7713,13 @@
           "price": "$ 219.00",
           "stock": "46",
           "url": "https://cn.cohcigars.com/cigars-la-flor-de-cano"
+        },
+        "cohcigars:5774:6238": {
+          "id": "cohcigars:5774:6238",
+          "name": "Jose L. Piedra - Petit Caballeros (12 盒)",
+          "price": "$ 99.00",
+          "stock": "100",
+          "url": "https://cn.cohcigars.com/cigars-jose-l.-piedra"
         },
         "cohcigars:58:94": {
           "id": "cohcigars:58:94",
@@ -7648,7 +7767,7 @@
           "id": "cohcigars:642:21493",
           "name": "Cohiba - Siglo I A/T (3x2 盒)",
           "price": "$ 165.00",
-          "stock": "68",
+          "stock": "66",
           "url": "https://cn.cohcigars.com/cigars-cohiba"
         },
         "cohcigars:642:756": {
@@ -7662,7 +7781,7 @@
           "id": "cohcigars:66:104",
           "name": "Diplomaticos - No.2 (25 盒)",
           "price": "$ 665.00",
-          "stock": "3",
+          "stock": "1",
           "url": "https://cn.cohcigars.com/cigars-diplomaticos"
         },
         "cohcigars:683:789": {
@@ -7914,14 +8033,14 @@
           "id": "cohcigars:77:117",
           "name": "H.Upmann - Upmann No.2 (25 盒)",
           "price": "$ 986.00",
-          "stock": "4",
+          "stock": "2",
           "url": "https://cn.cohcigars.com/cigars-h.upmann"
         },
         "cohcigars:780:858": {
           "id": "cohcigars:780:858",
           "name": "Romeo Y Julieta - Sport Largos (25 盒)",
           "price": "$ 825.00",
-          "stock": "7",
+          "stock": "6",
           "url": "https://cn.cohcigars.com/cigars-romeo-y-julieta"
         },
         "cohcigars:8139:8689": {
@@ -8029,6 +8148,13 @@
           "stock": "112",
           "url": "https://cn.cohcigars.com/cigars-partagas"
         },
+        "cohcigars:8959:9602": {
+          "id": "cohcigars:8959:9602",
+          "name": "Rafael Gonzalez - Coronas de Lonsdales (10 盒)",
+          "price": "$ 195.00",
+          "stock": "19",
+          "url": "https://cn.cohcigars.com/cigars-rafael-gonzalez"
+        },
         "cohcigars:8963:15587": {
           "id": "cohcigars:8963:15587",
           "name": "Vegueros - Centrogordos (4x4 盒)",
@@ -8085,6 +8211,13 @@
           "stock": "17",
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         },
+        "cohcigars:913:956": {
+          "id": "cohcigars:913:956",
+          "name": "Rafael Gonzalez - Panetelas Extra (25 盒)",
+          "price": "$ 180.00",
+          "stock": "20",
+          "url": "https://cn.cohcigars.com/cigars-rafael-gonzalez"
+        },
         "cohcigars:914:957": {
           "id": "cohcigars:914:957",
           "name": "Montecristo - Regata A/T (15 盒)",
@@ -8098,6 +8231,13 @@
           "price": "$ 345.00",
           "stock": "54",
           "url": "https://cn.cohcigars.com/cigars-hoyo-de-monterrey"
+        },
+        "cohcigars:9240:9885": {
+          "id": "cohcigars:9240:9885",
+          "name": "La Gloria Cubana - Turquinos (10 盒)",
+          "price": "$ 345.00",
+          "stock": "20",
+          "url": "https://cn.cohcigars.com/cigars-la-gloria-cubana"
         },
         "cohcigars:924:967": {
           "id": "cohcigars:924:967",
@@ -8224,6 +8364,13 @@
           "price": "$ 165.00",
           "stock": "81",
           "url": "https://cn.cohcigars.com/cigars-hoyo-de-monterrey"
+        },
+        "cohcigars:970:1027": {
+          "id": "cohcigars:970:1027",
+          "name": "Quintero Y Hermano - Favoritos (25 盒)",
+          "price": "$ 255.00",
+          "stock": "50",
+          "url": "https://cn.cohcigars.com/cigars-quintero-y-hermano"
         },
         "cohcigars:9:19938": {
           "id": "cohcigars:9:19938",
@@ -9467,7 +9614,7 @@
           "url": "https://www.ihavanas.com/details.php?ptype=cigars&pid=Partagas"
         }
       },
-      "last_checked": "2026-12-14T14:23:42+00:00",
+      "last_checked": "2026-12-15T07:57:49+00:00",
       "last_count": 179,
       "last_error": null,
       "previous": {
