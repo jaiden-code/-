@@ -34,7 +34,7 @@
           "id": "cohcigars:102:147",
           "name": "Hoyo de Monterrey - Epicure No.2 (25 盒)",
           "price": "$ 735.00",
-          "stock": "10",
+          "stock": "9",
           "url": "https://cn.cohcigars.com/cigars-hoyo-de-monterrey"
         },
         "cohcigars:102:148": {
@@ -452,7 +452,7 @@
         },
         "cohcigars:1256:24626": {
           "id": "cohcigars:1256:24626",
-          "name": "Partagas - Serie D No.5 (3x2 盒)",
+          "name": "Partagas - Serie D No.4 A/T (3x2 盒)",
           "price": "$ 199.00",
           "stock": "98",
           "url": "https://cn.cohcigars.com/cigars-partagas"
@@ -508,8 +508,8 @@
         },
         "cohcigars:136:203": {
           "id": "cohcigars:136:203",
-          "name": "Partagas - Serie Club 10x10 (25 盒)",
-          "price": "$ 705.00",
+          "name": "Partagas - Serie D No.4 (25 盒)",
+          "price": "$ 760.00",
           "stock": "25",
           "url": "https://cn.cohcigars.com/cigars-partagas"
         },
@@ -531,7 +531,7 @@
           "id": "cohcigars:13:21",
           "name": "Montecristo - No.3 (5x5 盒)",
           "price": "$ 585.00",
-          "stock": "34",
+          "stock": "33",
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         },
         "cohcigars:13:21532": {
@@ -621,8 +621,8 @@
         "cohcigars:14:24": {
           "id": "cohcigars:14:24",
           "name": "Montecristo - No.4 (25 盒)",
-          "price": "$ 495.00",
-          "stock": "20",
+          "price": "$ 445.00",
+          "stock": "100",
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         },
         "cohcigars:14:26712": {
@@ -1020,7 +1020,7 @@
         "cohcigars:196:25110": {
           "id": "cohcigars:196:25110",
           "name": "Romeo Y Julieta - Churchills A/T (3x2 盒)",
-          "price": "$ 270.00",
+          "price": "$ 350.00",
           "stock": "11",
           "url": "https://cn.cohcigars.com/cigars-romeo-y-julieta"
         },
@@ -2013,21 +2013,21 @@
         },
         "cohcigars:251:355": {
           "id": "cohcigars:251:355",
-          "name": "Trinidad - Fundadores (24 盒)",
+          "name": "Trinidad - Media Luna (24 盒)",
           "price": "$ 605.00",
           "stock": "129",
           "url": "https://cn.cohcigars.com/cigars-trinidad"
         },
         "cohcigars:251:356": {
           "id": "cohcigars:251:356",
-          "name": "Trinidad - Fundadores (12 盒)",
+          "name": "Trinidad - Media Luna (12 盒)",
           "price": "$ 390.00",
           "stock": "154",
           "url": "https://cn.cohcigars.com/cigars-trinidad"
         },
         "cohcigars:252:358": {
           "id": "cohcigars:252:358",
-          "name": "Trinidad - Fundadores (12 盒)",
+          "name": "Trinidad - Media Luna (12 盒)",
           "price": "$ 1440.00",
           "stock": "35",
           "url": "https://cn.cohcigars.com/cigars-trinidad"
@@ -2097,8 +2097,8 @@
         },
         "cohcigars:25977:26870": {
           "id": "cohcigars:25977:26870",
-          "name": "Hoyo de Monterrey - Le Hoyo De San Juan A/T (10 盒)",
-          "price": "$ 395.00",
+          "name": "Hoyo de Monterrey - Le Hoyo de San Luis (10 盒)",
+          "price": "$ 505.00",
           "stock": "40",
           "url": "https://cn.cohcigars.com/cigars-hoyo-de-monterrey"
         },
@@ -2631,7 +2631,7 @@
           "id": "cohcigars:2863:3180",
           "name": "Quai Dorsay - No.50 (10 盒)",
           "price": "$ 308.00",
-          "stock": "20",
+          "stock": "19",
           "url": "https://cn.cohcigars.com/cigars-quai-dorsay"
         },
         "cohcigars:2863:3181": {
@@ -3336,9 +3336,9 @@
         },
         "cohcigars:368:594": {
           "id": "cohcigars:368:594",
-          "name": "Partagas - Serie D No.5 (25 盒)",
-          "price": "$ 680.00",
-          "stock": "11",
+          "name": "Partagas - Serie D No.4 A/T (25 盒)",
+          "price": "$ 615.00",
+          "stock": "50",
           "url": "https://cn.cohcigars.com/cigars-partagas"
         },
         "cohcigars:3691:3992": {
@@ -3646,7 +3646,7 @@
           "id": "cohcigars:4616:4922",
           "name": "Quai Dorsay - No.54 (10 盒)",
           "price": "$ 380.00",
-          "stock": "12",
+          "stock": "11",
           "url": "https://cn.cohcigars.com/cigars-quai-dorsay"
         },
         "cohcigars:4619:4926": {
@@ -3707,16 +3707,16 @@
         },
         "cohcigars:4640:4953": {
           "id": "cohcigars:4640:4953",
-          "name": "Trinidad - Fundadores (12 盒)",
-          "price": "$ 590.00",
+          "name": "Trinidad - Media Luna (12 盒)",
+          "price": "$ 650.00",
           "stock": "7",
           "url": "https://cn.cohcigars.com/cigars-trinidad"
         },
         "cohcigars:4641:4954": {
           "id": "cohcigars:4641:4954",
-          "name": "Trinidad - Esmeralda (12 盒)",
-          "price": "$ 990.00",
-          "stock": "47",
+          "name": "Trinidad - Corcel Year of The Horse (12 盒)",
+          "price": "$ 699.00",
+          "stock": "100",
           "url": "https://cn.cohcigars.com/cigars-trinidad"
         },
         "cohcigars:466:725": {
@@ -3952,9 +3952,9 @@
         },
         "cohcigars:5773:6236": {
           "id": "cohcigars:5773:6236",
-          "name": "La Flor De Cano - Elegidos (10 盒)",
-          "price": "$ 219.00",
-          "stock": "46",
+          "name": "La Flor De Cano - 5 Pack- Grandiosos RE Asia Pacifico 2013 (10 盒)",
+          "price": "$ 155.00",
+          "stock": "100",
           "url": "https://cn.cohcigars.com/cigars-la-flor-de-cano"
         },
         "cohcigars:5774:6238": {
@@ -4316,8 +4316,8 @@
         },
         "cohcigars:780:858": {
           "id": "cohcigars:780:858",
-          "name": "Romeo Y Julieta - Sport Largos (25 盒)",
-          "price": "$ 825.00",
+          "name": "Romeo Y Julieta - Wide Churchills (25 盒)",
+          "price": "$ 910.00",
           "stock": "6",
           "url": "https://cn.cohcigars.com/cigars-romeo-y-julieta"
         },
@@ -4763,7 +4763,7 @@
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         }
       },
-      "last_checked": "2026-12-16T03:57:32+00:00",
+      "last_checked": "2026-12-16T07:00:31+00:00",
       "last_count": 515,
       "last_error": null,
       "previous": {
@@ -4792,7 +4792,7 @@
           "id": "cohcigars:102:147",
           "name": "Hoyo de Monterrey - Epicure No.2 (25 盒)",
           "price": "$ 735.00",
-          "stock": "10",
+          "stock": "9",
           "url": "https://cn.cohcigars.com/cigars-hoyo-de-monterrey"
         },
         "cohcigars:102:148": {
@@ -5077,7 +5077,7 @@
         },
         "cohcigars:1256:24626": {
           "id": "cohcigars:1256:24626",
-          "name": "Partagas - Serie D No.5 (3x2 盒)",
+          "name": "Partagas - Serie D No.4 A/T (3x2 盒)",
           "price": "$ 199.00",
           "stock": "98",
           "url": "https://cn.cohcigars.com/cigars-partagas"
@@ -5112,8 +5112,8 @@
         },
         "cohcigars:136:203": {
           "id": "cohcigars:136:203",
-          "name": "Partagas - Serie Club 10x10 (25 盒)",
-          "price": "$ 705.00",
+          "name": "Partagas - Serie D No.4 (25 盒)",
+          "price": "$ 760.00",
           "stock": "25",
           "url": "https://cn.cohcigars.com/cigars-partagas"
         },
@@ -5128,7 +5128,7 @@
           "id": "cohcigars:13:21",
           "name": "Montecristo - No.3 (5x5 盒)",
           "price": "$ 585.00",
-          "stock": "34",
+          "stock": "33",
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         },
         "cohcigars:13:21532": {
@@ -5197,8 +5197,8 @@
         "cohcigars:14:24": {
           "id": "cohcigars:14:24",
           "name": "Montecristo - No.4 (25 盒)",
-          "price": "$ 495.00",
-          "stock": "20",
+          "price": "$ 445.00",
+          "stock": "100",
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         },
         "cohcigars:14:26712": {
@@ -5519,7 +5519,7 @@
         "cohcigars:196:25110": {
           "id": "cohcigars:196:25110",
           "name": "Romeo Y Julieta - Churchills A/T (3x2 盒)",
-          "price": "$ 270.00",
+          "price": "$ 350.00",
           "stock": "11",
           "url": "https://cn.cohcigars.com/cigars-romeo-y-julieta"
         },
@@ -6351,21 +6351,21 @@
         },
         "cohcigars:251:355": {
           "id": "cohcigars:251:355",
-          "name": "Trinidad - Fundadores (24 盒)",
+          "name": "Trinidad - Media Luna (24 盒)",
           "price": "$ 605.00",
           "stock": "129",
           "url": "https://cn.cohcigars.com/cigars-trinidad"
         },
         "cohcigars:251:356": {
           "id": "cohcigars:251:356",
-          "name": "Trinidad - Fundadores (12 盒)",
+          "name": "Trinidad - Media Luna (12 盒)",
           "price": "$ 390.00",
           "stock": "154",
           "url": "https://cn.cohcigars.com/cigars-trinidad"
         },
         "cohcigars:252:358": {
           "id": "cohcigars:252:358",
-          "name": "Trinidad - Fundadores (12 盒)",
+          "name": "Trinidad - Media Luna (12 盒)",
           "price": "$ 1440.00",
           "stock": "35",
           "url": "https://cn.cohcigars.com/cigars-trinidad"
@@ -6421,8 +6421,8 @@
         },
         "cohcigars:25977:26870": {
           "id": "cohcigars:25977:26870",
-          "name": "Hoyo de Monterrey - Le Hoyo De San Juan A/T (10 盒)",
-          "price": "$ 395.00",
+          "name": "Hoyo de Monterrey - Le Hoyo de San Luis (10 盒)",
+          "price": "$ 505.00",
           "stock": "40",
           "url": "https://cn.cohcigars.com/cigars-hoyo-de-monterrey"
         },
@@ -6780,7 +6780,7 @@
           "id": "cohcigars:2863:3180",
           "name": "Quai Dorsay - No.50 (10 盒)",
           "price": "$ 308.00",
-          "stock": "20",
+          "stock": "19",
           "url": "https://cn.cohcigars.com/cigars-quai-dorsay"
         },
         "cohcigars:28640:29554": {
@@ -7268,9 +7268,9 @@
         },
         "cohcigars:368:594": {
           "id": "cohcigars:368:594",
-          "name": "Partagas - Serie D No.5 (25 盒)",
-          "price": "$ 680.00",
-          "stock": "11",
+          "name": "Partagas - Serie D No.4 A/T (25 盒)",
+          "price": "$ 615.00",
+          "stock": "50",
           "url": "https://cn.cohcigars.com/cigars-partagas"
         },
         "cohcigars:3711:4012": {
@@ -7445,7 +7445,7 @@
           "id": "cohcigars:4616:4922",
           "name": "Quai Dorsay - No.54 (10 盒)",
           "price": "$ 380.00",
-          "stock": "12",
+          "stock": "11",
           "url": "https://cn.cohcigars.com/cigars-quai-dorsay"
         },
         "cohcigars:4619:4926": {
@@ -7499,16 +7499,16 @@
         },
         "cohcigars:4640:4953": {
           "id": "cohcigars:4640:4953",
-          "name": "Trinidad - Fundadores (12 盒)",
-          "price": "$ 590.00",
+          "name": "Trinidad - Media Luna (12 盒)",
+          "price": "$ 650.00",
           "stock": "7",
           "url": "https://cn.cohcigars.com/cigars-trinidad"
         },
         "cohcigars:4641:4954": {
           "id": "cohcigars:4641:4954",
-          "name": "Trinidad - Esmeralda (12 盒)",
-          "price": "$ 990.00",
-          "stock": "47",
+          "name": "Trinidad - Corcel Year of The Horse (12 盒)",
+          "price": "$ 699.00",
+          "stock": "100",
           "url": "https://cn.cohcigars.com/cigars-trinidad"
         },
         "cohcigars:466:725": {
@@ -7702,9 +7702,9 @@
         },
         "cohcigars:5773:6236": {
           "id": "cohcigars:5773:6236",
-          "name": "La Flor De Cano - Elegidos (10 盒)",
-          "price": "$ 219.00",
-          "stock": "46",
+          "name": "La Flor De Cano - 5 Pack- Grandiosos RE Asia Pacifico 2013 (10 盒)",
+          "price": "$ 155.00",
+          "stock": "100",
           "url": "https://cn.cohcigars.com/cigars-la-flor-de-cano"
         },
         "cohcigars:5774:6238": {
@@ -8031,8 +8031,8 @@
         },
         "cohcigars:780:858": {
           "id": "cohcigars:780:858",
-          "name": "Romeo Y Julieta - Sport Largos (25 盒)",
-          "price": "$ 825.00",
+          "name": "Romeo Y Julieta - Wide Churchills (25 盒)",
+          "price": "$ 910.00",
           "stock": "6",
           "url": "https://cn.cohcigars.com/cigars-romeo-y-julieta"
         },
@@ -9607,7 +9607,7 @@
           "url": "https://www.ihavanas.com/details.php?ptype=cigars&pid=Partagas"
         }
       },
-      "last_checked": "2026-12-16T03:57:15+00:00",
+      "last_checked": "2026-12-16T07:00:13+00:00",
       "last_count": 179,
       "last_error": null,
       "previous": {
