@@ -622,7 +622,7 @@
           "id": "cohcigars:14:24",
           "name": "Montecristo - No.4 (25 盒)",
           "price": "$ 445.00",
-          "stock": "100",
+          "stock": "99",
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         },
         "cohcigars:14:26712": {
@@ -846,7 +846,7 @@
           "id": "cohcigars:1802:2041",
           "name": "Vintage - Montecristo No.3- - 2016 (25 盒)",
           "price": "$ 599.00",
-          "stock": "42",
+          "stock": "40",
           "url": "https://cn.cohcigars.com/cigars-vintage"
         },
         "cohcigars:1820:2061": {
@@ -4763,7 +4763,7 @@
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         }
       },
-      "last_checked": "2026-12-16T23:15:16+00:00",
+      "last_checked": "2026-12-17T01:26:43+00:00",
       "last_count": 515,
       "last_error": null,
       "previous": {
@@ -5198,7 +5198,7 @@
           "id": "cohcigars:14:24",
           "name": "Montecristo - No.4 (25 盒)",
           "price": "$ 445.00",
-          "stock": "100",
+          "stock": "99",
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         },
         "cohcigars:14:26712": {
@@ -5387,7 +5387,7 @@
           "id": "cohcigars:1802:2041",
           "name": "Vintage - Montecristo No.3- - 2016 (25 盒)",
           "price": "$ 599.00",
-          "stock": "42",
+          "stock": "40",
           "url": "https://cn.cohcigars.com/cigars-vintage"
         },
         "cohcigars:185:264": {
@@ -9607,7 +9607,7 @@
           "url": "https://www.ihavanas.com/details.php?ptype=cigars&pid=Partagas"
         }
       },
-      "last_checked": "2026-12-16T23:14:56+00:00",
+      "last_checked": "2026-12-17T01:26:23+00:00",
       "last_count": 179,
       "last_error": null,
       "previous": {
