@@ -300,7 +300,7 @@
           "id": "cohcigars:118:175",
           "name": "Juan Lopez - Seleccion No.1 (25 盒)",
           "price": "$ 588.00",
-          "stock": "17",
+          "stock": "16",
           "url": "https://cn.cohcigars.com/cigars-juan-lopez"
         },
         "cohcigars:1191:1290": {
@@ -601,7 +601,7 @@
           "id": "cohcigars:148:220",
           "name": "Partagas - Lusitanias (10 盒)",
           "price": "$ 135.00",
-          "stock": "172",
+          "stock": "171",
           "url": "https://cn.cohcigars.com/cigars-partagas"
         },
         "cohcigars:14964:15628": {
@@ -622,7 +622,7 @@
           "id": "cohcigars:14:24",
           "name": "Montecristo - No.4 (25 盒)",
           "price": "$ 445.00",
-          "stock": "99",
+          "stock": "97",
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         },
         "cohcigars:14:26712": {
@@ -655,7 +655,7 @@
         },
         "cohcigars:1554:1749": {
           "id": "cohcigars:1554:1749",
-          "name": "Vegueros - Entretiempos (16 盒)",
+          "name": "Vegueros - Centrogordos (16 盒)",
           "price": "$ 199.00",
           "stock": "25",
           "url": "https://cn.cohcigars.com/cigars-vegueros"
@@ -986,7 +986,7 @@
           "id": "cohcigars:1950:23681",
           "name": "Montecristo - Mini Filter Aroma – 20 x 5 (20x5 盒)",
           "price": "$ 125.00",
-          "stock": "390",
+          "stock": "389",
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         },
         "cohcigars:1951:23690": {
@@ -1315,7 +1315,7 @@
           "id": "cohcigars:21:38",
           "name": "Bolivar - Belicosos Finos (25 盒)",
           "price": "$ 788.00",
-          "stock": "2",
+          "stock": "1",
           "url": "https://cn.cohcigars.com/cigars-bolivar"
         },
         "cohcigars:22284:23046": {
@@ -1784,7 +1784,7 @@
           "id": "cohcigars:23878:24706",
           "name": "Trinidad - Robusto Extra Gift Box (10x3 盒)",
           "price": "$ 59.00",
-          "stock": "25",
+          "stock": "24",
           "url": "https://cn.cohcigars.com/cigars-trinidad"
         },
         "cohcigars:23879:24707": {
@@ -1980,7 +1980,7 @@
           "id": "cohcigars:2503:2790",
           "name": "Cohiba - Robustos A/T (10 x 10 盒)",
           "price": "$ 205.00",
-          "stock": "40",
+          "stock": "39",
           "url": "https://cn.cohcigars.com/cigars-cohiba"
         },
         "cohcigars:2507:2794": {
@@ -2197,7 +2197,7 @@
           "id": "cohcigars:262:6237",
           "name": "Jose L. Piedra - Petit Cazadores (12 盒)",
           "price": "$ 90.00",
-          "stock": "50",
+          "stock": "49",
           "url": "https://cn.cohcigars.com/cigars-jose-l.-piedra"
         },
         "cohcigars:26311:27219": {
@@ -2344,7 +2344,7 @@
           "id": "cohcigars:267:23689",
           "name": "Romeo Y Julieta - Petit Royales A/T (25x2 盒)",
           "price": "$ 99.00",
-          "stock": "467",
+          "stock": "465",
           "url": "https://cn.cohcigars.com/cigars-romeo-y-julieta"
         },
         "cohcigars:26868:27771": {
@@ -2631,7 +2631,7 @@
           "id": "cohcigars:2863:3180",
           "name": "Quai Dorsay - No.50 (10 盒)",
           "price": "$ 308.00",
-          "stock": "19",
+          "stock": "18",
           "url": "https://cn.cohcigars.com/cigars-quai-dorsay"
         },
         "cohcigars:2863:3181": {
@@ -3877,7 +3877,7 @@
           "id": "cohcigars:5142:5552",
           "name": "Montecristo - Regata A/T (10x10 盒)",
           "price": "$ 150.00",
-          "stock": "849",
+          "stock": "848",
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         },
         "cohcigars:52:84": {
@@ -3954,7 +3954,7 @@
           "id": "cohcigars:5773:6236",
           "name": "La Flor De Cano - 5 Pack- Grandiosos RE Asia Pacifico 2013 (10 盒)",
           "price": "$ 155.00",
-          "stock": "94",
+          "stock": "93",
           "url": "https://cn.cohcigars.com/cigars-la-flor-de-cano"
         },
         "cohcigars:5774:6238": {
@@ -4763,8 +4763,8 @@
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         }
       },
-      "last_checked": "2026-12-17T01:26:43+00:00",
-      "last_count": 515,
+      "last_checked": "2026-12-17T06:38:54+00:00",
+      "last_count": 513,
       "last_error": null,
       "previous": {
         "cohcigars:1011:1082": {
@@ -4967,7 +4967,7 @@
           "id": "cohcigars:118:175",
           "name": "Juan Lopez - Seleccion No.1 (25 盒)",
           "price": "$ 588.00",
-          "stock": "17",
+          "stock": "16",
           "url": "https://cn.cohcigars.com/cigars-juan-lopez"
         },
         "cohcigars:1191:1290": {
@@ -5177,7 +5177,7 @@
           "id": "cohcigars:148:220",
           "name": "Partagas - Lusitanias (10 盒)",
           "price": "$ 135.00",
-          "stock": "172",
+          "stock": "171",
           "url": "https://cn.cohcigars.com/cigars-partagas"
         },
         "cohcigars:14964:15628": {
@@ -5198,7 +5198,7 @@
           "id": "cohcigars:14:24",
           "name": "Montecristo - No.4 (25 盒)",
           "price": "$ 445.00",
-          "stock": "99",
+          "stock": "97",
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         },
         "cohcigars:14:26712": {
@@ -5231,7 +5231,7 @@
         },
         "cohcigars:1554:1749": {
           "id": "cohcigars:1554:1749",
-          "name": "Vegueros - Entretiempos (16 盒)",
+          "name": "Vegueros - Centrogordos (16 盒)",
           "price": "$ 199.00",
           "stock": "25",
           "url": "https://cn.cohcigars.com/cigars-vegueros"
@@ -5298,13 +5298,6 @@
           "price": "$ 620.00",
           "stock": "8",
           "url": "https://cn.cohcigars.com/cigars-punch"
-        },
-        "cohcigars:1665:1881": {
-          "id": "cohcigars:1665:1881",
-          "name": "Vegueros - Entretiempos (16 盒)",
-          "price": "$ 286.00",
-          "stock": "20",
-          "url": "https://cn.cohcigars.com/cigars-vegueros"
         },
         "cohcigars:1679:1902": {
           "id": "cohcigars:1679:1902",
@@ -5492,7 +5485,7 @@
           "id": "cohcigars:1950:23681",
           "name": "Montecristo - Mini Filter Aroma – 20 x 5 (20x5 盒)",
           "price": "$ 125.00",
-          "stock": "390",
+          "stock": "389",
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         },
         "cohcigars:1951:23690": {
@@ -5726,13 +5719,6 @@
           "stock": "99",
           "url": "https://cn.cohcigars.com/cigars-partagas"
         },
-        "cohcigars:214:2408": {
-          "id": "cohcigars:214:2408",
-          "name": "Romeo Y Julieta - Exhibicion No.4 (10 盒)",
-          "price": "$ 129.00",
-          "stock": "1",
-          "url": "https://cn.cohcigars.com/cigars-romeo-y-julieta"
-        },
         "cohcigars:214:307": {
           "id": "cohcigars:214:307",
           "name": "Romeo Y Julieta - Mille Fleurs (25 盒)",
@@ -5772,7 +5758,7 @@
           "id": "cohcigars:21:38",
           "name": "Bolivar - Belicosos Finos (25 盒)",
           "price": "$ 788.00",
-          "stock": "2",
+          "stock": "1",
           "url": "https://cn.cohcigars.com/cigars-bolivar"
         },
         "cohcigars:22284:23046": {
@@ -6157,7 +6143,7 @@
           "id": "cohcigars:23878:24706",
           "name": "Trinidad - Robusto Extra Gift Box (10x3 盒)",
           "price": "$ 59.00",
-          "stock": "25",
+          "stock": "24",
           "url": "https://cn.cohcigars.com/cigars-trinidad"
         },
         "cohcigars:23879:24707": {
@@ -6332,7 +6318,7 @@
           "id": "cohcigars:2503:2790",
           "name": "Cohiba - Robustos A/T (10 x 10 盒)",
           "price": "$ 205.00",
-          "stock": "40",
+          "stock": "39",
           "url": "https://cn.cohcigars.com/cigars-cohiba"
         },
         "cohcigars:25142:26026": {
@@ -6451,7 +6437,7 @@
           "id": "cohcigars:262:6237",
           "name": "Jose L. Piedra - Petit Cazadores (12 盒)",
           "price": "$ 90.00",
-          "stock": "50",
+          "stock": "49",
           "url": "https://cn.cohcigars.com/cigars-jose-l.-piedra"
         },
         "cohcigars:26311:27219": {
@@ -6549,7 +6535,7 @@
           "id": "cohcigars:267:23689",
           "name": "Romeo Y Julieta - Petit Royales A/T (25x2 盒)",
           "price": "$ 99.00",
-          "stock": "467",
+          "stock": "465",
           "url": "https://cn.cohcigars.com/cigars-romeo-y-julieta"
         },
         "cohcigars:268:384": {
@@ -6780,7 +6766,7 @@
           "id": "cohcigars:2863:3180",
           "name": "Quai Dorsay - No.50 (10 盒)",
           "price": "$ 308.00",
-          "stock": "19",
+          "stock": "18",
           "url": "https://cn.cohcigars.com/cigars-quai-dorsay"
         },
         "cohcigars:28640:29554": {
@@ -7648,7 +7634,7 @@
           "id": "cohcigars:5142:5552",
           "name": "Montecristo - Regata A/T (10x10 盒)",
           "price": "$ 150.00",
-          "stock": "849",
+          "stock": "848",
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         },
         "cohcigars:52:84": {
@@ -7704,7 +7690,7 @@
           "id": "cohcigars:5773:6236",
           "name": "La Flor De Cano - 5 Pack- Grandiosos RE Asia Pacifico 2013 (10 盒)",
           "price": "$ 155.00",
-          "stock": "94",
+          "stock": "93",
           "url": "https://cn.cohcigars.com/cigars-la-flor-de-cano"
         },
         "cohcigars:5774:6238": {
@@ -9607,7 +9593,7 @@
           "url": "https://www.ihavanas.com/details.php?ptype=cigars&pid=Partagas"
         }
       },
-      "last_checked": "2026-12-17T01:26:23+00:00",
+      "last_checked": "2026-12-17T06:38:33+00:00",
       "last_count": 179,
       "last_error": null,
       "previous": {
