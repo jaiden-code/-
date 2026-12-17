@@ -321,7 +321,7 @@
           "id": "cohcigars:11:17",
           "name": "Montecristo - No.1 (25 盒)",
           "price": "$ 825.00",
-          "stock": "6",
+          "stock": "5",
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         },
         "cohcigars:12097:12750": {
@@ -601,7 +601,7 @@
           "id": "cohcigars:148:220",
           "name": "Partagas - Lusitanias (10 盒)",
           "price": "$ 135.00",
-          "stock": "171",
+          "stock": "170",
           "url": "https://cn.cohcigars.com/cigars-partagas"
         },
         "cohcigars:14964:15628": {
@@ -2603,7 +2603,7 @@
           "id": "cohcigars:282:6163",
           "name": "Partagas - Cetros Year of the Snake (20x5 盒)",
           "price": "$ 90.00",
-          "stock": "890",
+          "stock": "889",
           "url": "https://cn.cohcigars.com/cigars-partagas"
         },
         "cohcigars:2840:3155": {
@@ -3716,7 +3716,7 @@
           "id": "cohcigars:4641:4954",
           "name": "Trinidad - Corcel Year of The Horse (12 盒)",
           "price": "$ 699.00",
-          "stock": "93",
+          "stock": "92",
           "url": "https://cn.cohcigars.com/cigars-trinidad"
         },
         "cohcigars:466:725": {
@@ -4528,7 +4528,7 @@
           "id": "cohcigars:911:28370",
           "name": "Montecristo - Master A/T (3x2 盒)",
           "price": "$ 155.00",
-          "stock": "16",
+          "stock": "15",
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         },
         "cohcigars:913:956": {
@@ -4763,7 +4763,7 @@
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         }
       },
-      "last_checked": "2026-12-17T16:40:04+00:00",
+      "last_checked": "2026-12-17T19:20:38+00:00",
       "last_count": 512,
       "last_error": null,
       "previous": {
@@ -4988,7 +4988,7 @@
           "id": "cohcigars:11:17",
           "name": "Montecristo - No.1 (25 盒)",
           "price": "$ 825.00",
-          "stock": "6",
+          "stock": "5",
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         },
         "cohcigars:12097:12750": {
@@ -5177,7 +5177,7 @@
           "id": "cohcigars:148:220",
           "name": "Partagas - Lusitanias (10 盒)",
           "price": "$ 135.00",
-          "stock": "171",
+          "stock": "170",
           "url": "https://cn.cohcigars.com/cigars-partagas"
         },
         "cohcigars:14964:15628": {
@@ -6738,7 +6738,7 @@
           "id": "cohcigars:282:6163",
           "name": "Partagas - Cetros Year of the Snake (20x5 盒)",
           "price": "$ 90.00",
-          "stock": "890",
+          "stock": "889",
           "url": "https://cn.cohcigars.com/cigars-partagas"
         },
         "cohcigars:2840:3155": {
@@ -7494,7 +7494,7 @@
           "id": "cohcigars:4641:4954",
           "name": "Trinidad - Corcel Year of The Horse (12 盒)",
           "price": "$ 699.00",
-          "stock": "93",
+          "stock": "92",
           "url": "https://cn.cohcigars.com/cigars-trinidad"
         },
         "cohcigars:466:725": {
@@ -8180,7 +8180,7 @@
           "id": "cohcigars:911:28370",
           "name": "Montecristo - Master A/T (3x2 盒)",
           "price": "$ 155.00",
-          "stock": "16",
+          "stock": "15",
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         },
         "cohcigars:913:956": {
@@ -9586,7 +9586,7 @@
           "url": "https://www.ihavanas.com/details.php?ptype=cigars&pid=Partagas"
         }
       },
-      "last_checked": "2026-12-17T16:39:45+00:00",
+      "last_checked": "2026-12-17T19:20:17+00:00",
       "last_count": 179,
       "last_error": null,
       "previous": {
