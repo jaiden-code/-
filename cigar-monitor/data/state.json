@@ -111,7 +111,7 @@
           "id": "cohcigars:11055:11705",
           "name": "Ramon Allones - Allones No.3 (10 盒)",
           "price": "$ 430.00",
-          "stock": "8",
+          "stock": "6",
           "url": "https://cn.cohcigars.com/cigars-ramon-allones"
         },
         "cohcigars:11056:11706": {
@@ -622,7 +622,7 @@
           "id": "cohcigars:14:24",
           "name": "Montecristo - No.4 (25 盒)",
           "price": "$ 445.00",
-          "stock": "96",
+          "stock": "95",
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         },
         "cohcigars:14:26712": {
@@ -636,7 +636,7 @@
           "id": "cohcigars:1544:1739",
           "name": "Quintero Y Hermano - Petit Quintero (25 盒)",
           "price": "$ 156.00",
-          "stock": "18",
+          "stock": "17",
           "url": "https://cn.cohcigars.com/cigars-quintero-y-hermano"
         },
         "cohcigars:154:227": {
@@ -797,7 +797,7 @@
           "id": "cohcigars:1735:1967",
           "name": "Hoyo de Monterrey - Le Hoyo De Rio Seco A/T (10 盒)",
           "price": "$ 355.00",
-          "stock": "18",
+          "stock": "16",
           "url": "https://cn.cohcigars.com/cigars-hoyo-de-monterrey"
         },
         "cohcigars:1735:1968": {
@@ -1047,9 +1047,9 @@
         },
         "cohcigars:198:281": {
           "id": "cohcigars:198:281",
-          "name": "Romeo Y Julieta - Coronitas En Cedros (25 盒)",
-          "price": "$ 405.00",
-          "stock": "29",
+          "name": "Romeo Y Julieta - Club Limited Edition Tin (25 盒)",
+          "price": "$ 299.00",
+          "stock": "19",
           "url": "https://cn.cohcigars.com/cigars-romeo-y-julieta"
         },
         "cohcigars:19920:20641": {
@@ -1756,7 +1756,7 @@
           "id": "cohcigars:2376:25889",
           "name": "Quintero Y Hermano - Tubulares A/T (3x3 盒)",
           "price": "$ 79.00",
-          "stock": "111",
+          "stock": "110",
           "url": "https://cn.cohcigars.com/cigars-quintero-y-hermano"
         },
         "cohcigars:2379:2652": {
@@ -3330,8 +3330,8 @@
         "cohcigars:366:541": {
           "id": "cohcigars:366:541",
           "name": "Hoyo de Monterrey - Epicure De Luxe (10 盒)",
-          "price": "$ 265.00",
-          "stock": "8",
+          "price": "$ 299.00",
+          "stock": "99",
           "url": "https://cn.cohcigars.com/cigars-hoyo-de-monterrey"
         },
         "cohcigars:3687:3988": {
@@ -3651,9 +3651,9 @@
         },
         "cohcigars:4616:4922": {
           "id": "cohcigars:4616:4922",
-          "name": "Quai Dorsay - No.54 (10 盒)",
-          "price": "$ 380.00",
-          "stock": "11",
+          "name": "Quai Dorsay - No.52 (10 盒)",
+          "price": "$ 295.00",
+          "stock": "96",
           "url": "https://cn.cohcigars.com/cigars-quai-dorsay"
         },
         "cohcigars:4619:4926": {
@@ -3674,7 +3674,7 @@
           "id": "cohcigars:4632:5067",
           "name": "Hoyo de Monterrey - Epicure No.3 (10 盒)",
           "price": "$ 335.00",
-          "stock": "42",
+          "stock": "41",
           "url": "https://cn.cohcigars.com/cigars-hoyo-de-monterrey"
         },
         "cohcigars:4633:4945": {
@@ -4057,9 +4057,9 @@
         },
         "cohcigars:6937:8690": {
           "id": "cohcigars:6937:8690",
-          "name": "Ramon Allones - Phoenicio 40th Anniversary RE Libano 2019 (10 盒)",
-          "price": "$ 1230.00",
-          "stock": "28",
+          "name": "Ramon Allones - Casino RE Monaco (10 盒)",
+          "price": "$ 950.00",
+          "stock": "20",
           "url": "https://cn.cohcigars.com/cigars-ramon-allones"
         },
         "cohcigars:6955:7467": {
@@ -4143,7 +4143,7 @@
           "id": "cohcigars:7020:7532",
           "name": "Singles 6 Stick Min - 1 x H.Upmann Magnum 54 (1 盒)",
           "price": "$ 34.00",
-          "stock": "182",
+          "stock": "179",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:70:109": {
@@ -4171,7 +4171,7 @@
           "id": "cohcigars:7211:7719",
           "name": "Singles 6 Stick Min - 1 x H.Upmann Magnum 50 (1 盒)",
           "price": "$ 38.00",
-          "stock": "132",
+          "stock": "129",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:7212:7720": {
@@ -4325,7 +4325,7 @@
           "id": "cohcigars:780:858",
           "name": "Romeo Y Julieta - Wide Churchills (25 盒)",
           "price": "$ 910.00",
-          "stock": "6",
+          "stock": "5",
           "url": "https://cn.cohcigars.com/cigars-romeo-y-julieta"
         },
         "cohcigars:8139:8689": {
@@ -4770,7 +4770,7 @@
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         }
       },
-      "last_checked": "2026-12-18T08:25:32+00:00",
+      "last_checked": "2026-12-18T13:23:53+00:00",
       "last_count": 513,
       "last_error": null,
       "previous": {
@@ -4848,7 +4848,7 @@
           "id": "cohcigars:11055:11705",
           "name": "Ramon Allones - Allones No.3 (10 盒)",
           "price": "$ 430.00",
-          "stock": "8",
+          "stock": "6",
           "url": "https://cn.cohcigars.com/cigars-ramon-allones"
         },
         "cohcigars:11057:11707": {
@@ -5205,7 +5205,7 @@
           "id": "cohcigars:14:24",
           "name": "Montecristo - No.4 (25 盒)",
           "price": "$ 445.00",
-          "stock": "96",
+          "stock": "95",
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         },
         "cohcigars:14:26712": {
@@ -5219,7 +5219,7 @@
           "id": "cohcigars:1544:1739",
           "name": "Quintero Y Hermano - Petit Quintero (25 盒)",
           "price": "$ 156.00",
-          "stock": "18",
+          "stock": "17",
           "url": "https://cn.cohcigars.com/cigars-quintero-y-hermano"
         },
         "cohcigars:154:227": {
@@ -5359,14 +5359,7 @@
           "id": "cohcigars:1735:1967",
           "name": "Hoyo de Monterrey - Le Hoyo De Rio Seco A/T (10 盒)",
           "price": "$ 355.00",
-          "stock": "18",
-          "url": "https://cn.cohcigars.com/cigars-hoyo-de-monterrey"
-        },
-        "cohcigars:1735:1968": {
-          "id": "cohcigars:1735:1968",
-          "name": "Hoyo de Monterrey - Le Hoyo de San Juan (25 盒)",
-          "price": "$ 884.00",
-          "stock": "1",
+          "stock": "16",
           "url": "https://cn.cohcigars.com/cigars-hoyo-de-monterrey"
         },
         "cohcigars:1790:2029": {
@@ -5539,9 +5532,9 @@
         },
         "cohcigars:198:281": {
           "id": "cohcigars:198:281",
-          "name": "Romeo Y Julieta - Coronitas En Cedros (25 盒)",
-          "price": "$ 405.00",
-          "stock": "29",
+          "name": "Romeo Y Julieta - Club Limited Edition Tin (25 盒)",
+          "price": "$ 299.00",
+          "stock": "19",
           "url": "https://cn.cohcigars.com/cigars-romeo-y-julieta"
         },
         "cohcigars:19936:20657": {
@@ -6129,7 +6122,7 @@
           "id": "cohcigars:2376:25889",
           "name": "Quintero Y Hermano - Tubulares A/T (3x3 盒)",
           "price": "$ 79.00",
-          "stock": "111",
+          "stock": "110",
           "url": "https://cn.cohcigars.com/cigars-quintero-y-hermano"
         },
         "cohcigars:2379:2652": {
@@ -7259,6 +7252,13 @@
           "stock": "20",
           "url": "https://cn.cohcigars.com/cigars-vintage"
         },
+        "cohcigars:366:541": {
+          "id": "cohcigars:366:541",
+          "name": "Hoyo de Monterrey - Epicure De Luxe (10 盒)",
+          "price": "$ 299.00",
+          "stock": "99",
+          "url": "https://cn.cohcigars.com/cigars-hoyo-de-monterrey"
+        },
         "cohcigars:3687:3988": {
           "id": "cohcigars:3687:3988",
           "name": "Vintage - La Gloria Cubana Medaille Dor No.4 - 2010 (25 盒)",
@@ -7443,9 +7443,9 @@
         },
         "cohcigars:4616:4922": {
           "id": "cohcigars:4616:4922",
-          "name": "Quai Dorsay - No.54 (10 盒)",
-          "price": "$ 380.00",
-          "stock": "11",
+          "name": "Quai Dorsay - No.52 (10 盒)",
+          "price": "$ 295.00",
+          "stock": "96",
           "url": "https://cn.cohcigars.com/cigars-quai-dorsay"
         },
         "cohcigars:4619:4926": {
@@ -7466,7 +7466,7 @@
           "id": "cohcigars:4632:5067",
           "name": "Hoyo de Monterrey - Epicure No.3 (10 盒)",
           "price": "$ 335.00",
-          "stock": "42",
+          "stock": "41",
           "url": "https://cn.cohcigars.com/cigars-hoyo-de-monterrey"
         },
         "cohcigars:4633:4945": {
@@ -7786,9 +7786,9 @@
         },
         "cohcigars:6937:8690": {
           "id": "cohcigars:6937:8690",
-          "name": "Ramon Allones - Phoenicio 40th Anniversary RE Libano 2019 (10 盒)",
-          "price": "$ 1230.00",
-          "stock": "28",
+          "name": "Ramon Allones - Casino RE Monaco (10 盒)",
+          "price": "$ 950.00",
+          "stock": "20",
           "url": "https://cn.cohcigars.com/cigars-ramon-allones"
         },
         "cohcigars:6955:7467": {
@@ -7865,7 +7865,7 @@
           "id": "cohcigars:7020:7532",
           "name": "Singles 6 Stick Min - 1 x H.Upmann Magnum 54 (1 盒)",
           "price": "$ 34.00",
-          "stock": "182",
+          "stock": "179",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:70:109": {
@@ -7893,7 +7893,7 @@
           "id": "cohcigars:7211:7719",
           "name": "Singles 6 Stick Min - 1 x H.Upmann Magnum 50 (1 盒)",
           "price": "$ 38.00",
-          "stock": "132",
+          "stock": "129",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:7212:7720": {
@@ -8026,7 +8026,7 @@
           "id": "cohcigars:780:858",
           "name": "Romeo Y Julieta - Wide Churchills (25 盒)",
           "price": "$ 910.00",
-          "stock": "6",
+          "stock": "5",
           "url": "https://cn.cohcigars.com/cigars-romeo-y-julieta"
         },
         "cohcigars:8139:8689": {
@@ -9600,7 +9600,7 @@
           "url": "https://www.ihavanas.com/details.php?ptype=cigars&pid=Partagas"
         }
       },
-      "last_checked": "2026-12-18T08:25:16+00:00",
+      "last_checked": "2026-12-18T13:23:31+00:00",
       "last_count": 179,
       "last_error": null,
       "previous": {
