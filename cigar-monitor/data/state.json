@@ -258,7 +258,7 @@
           "id": "cohcigars:11350:12000",
           "name": "Hoyo de Monterrey - Epicure No.3 (10 盒)",
           "price": "$ 350.00",
-          "stock": "8",
+          "stock": "6",
           "url": "https://cn.cohcigars.com/cigars-hoyo-de-monterrey"
         },
         "cohcigars:11350:12001": {
@@ -797,7 +797,7 @@
           "id": "cohcigars:1735:1967",
           "name": "Hoyo de Monterrey - Le Hoyo De Rio Seco A/T (10 盒)",
           "price": "$ 355.00",
-          "stock": "19",
+          "stock": "18",
           "url": "https://cn.cohcigars.com/cigars-hoyo-de-monterrey"
         },
         "cohcigars:1735:1968": {
@@ -2739,6 +2739,13 @@
           "stock": "10",
           "url": "https://cn.cohcigars.com/cigars-vintage"
         },
+        "cohcigars:29871:30801": {
+          "id": "cohcigars:29871:30801",
+          "name": "Ramon Allones - Phoenicio 40th Anniversary RE Libano 2019 (20 盒)",
+          "price": "$ 153.00",
+          "stock": "20",
+          "url": "https://cn.cohcigars.com/regional-release"
+        },
         "cohcigars:29:47": {
           "id": "cohcigars:29:47",
           "name": "Bolivar - Petit Coronas (25 盒)",
@@ -3667,7 +3674,7 @@
           "id": "cohcigars:4632:5067",
           "name": "Hoyo de Monterrey - Epicure No.3 (10 盒)",
           "price": "$ 335.00",
-          "stock": "43",
+          "stock": "42",
           "url": "https://cn.cohcigars.com/cigars-hoyo-de-monterrey"
         },
         "cohcigars:4633:4945": {
@@ -3695,7 +3702,7 @@
           "id": "cohcigars:4634:5086",
           "name": "Vegueros - Centrofinos (4x4 盒)",
           "price": "$ 248.00",
-          "stock": "12",
+          "stock": "10",
           "url": "https://cn.cohcigars.com/cigars-vegueros"
         },
         "cohcigars:463:723": {
@@ -4017,7 +4024,7 @@
           "id": "cohcigars:642:21493",
           "name": "Cohiba - Siglo I A/T (3x2 盒)",
           "price": "$ 165.00",
-          "stock": "63",
+          "stock": "62",
           "url": "https://cn.cohcigars.com/cigars-cohiba"
         },
         "cohcigars:642:756": {
@@ -4430,7 +4437,7 @@
           "id": "cohcigars:8807:9440",
           "name": "Cohiba - 5 Pack- Piramides Extra A/T (10 盒)",
           "price": "$ 3800.00",
-          "stock": "47",
+          "stock": "46",
           "url": "https://cn.cohcigars.com/cigars-cohiba"
         },
         "cohcigars:8822:19989": {
@@ -4458,7 +4465,7 @@
           "id": "cohcigars:8963:15587",
           "name": "Vegueros - Centrogordos (4x4 盒)",
           "price": "$ 265.00",
-          "stock": "16",
+          "stock": "15",
           "url": "https://cn.cohcigars.com/cigars-vegueros"
         },
         "cohcigars:8963:22877": {
@@ -4763,8 +4770,8 @@
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         }
       },
-      "last_checked": "2026-12-18T05:55:44+00:00",
-      "last_count": 512,
+      "last_checked": "2026-12-18T08:25:32+00:00",
+      "last_count": 513,
       "last_error": null,
       "previous": {
         "cohcigars:1011:1082": {
@@ -4939,7 +4946,7 @@
           "id": "cohcigars:11350:12000",
           "name": "Hoyo de Monterrey - Epicure No.3 (10 盒)",
           "price": "$ 350.00",
-          "stock": "8",
+          "stock": "6",
           "url": "https://cn.cohcigars.com/cigars-hoyo-de-monterrey"
         },
         "cohcigars:11350:12001": {
@@ -5352,7 +5359,7 @@
           "id": "cohcigars:1735:1967",
           "name": "Hoyo de Monterrey - Le Hoyo De Rio Seco A/T (10 盒)",
           "price": "$ 355.00",
-          "stock": "19",
+          "stock": "18",
           "url": "https://cn.cohcigars.com/cigars-hoyo-de-monterrey"
         },
         "cohcigars:1735:1968": {
@@ -6839,6 +6846,13 @@
           "stock": "51",
           "url": "https://cn.cohcigars.com/cigars-h.upmann"
         },
+        "cohcigars:29871:30801": {
+          "id": "cohcigars:29871:30801",
+          "name": "Ramon Allones - Phoenicio 40th Anniversary RE Libano 2019 (20 盒)",
+          "price": "$ 153.00",
+          "stock": "20",
+          "url": "https://cn.cohcigars.com/regional-release"
+        },
         "cohcigars:29:47": {
           "id": "cohcigars:29:47",
           "name": "Bolivar - Petit Coronas (25 盒)",
@@ -7452,7 +7466,7 @@
           "id": "cohcigars:4632:5067",
           "name": "Hoyo de Monterrey - Epicure No.3 (10 盒)",
           "price": "$ 335.00",
-          "stock": "43",
+          "stock": "42",
           "url": "https://cn.cohcigars.com/cigars-hoyo-de-monterrey"
         },
         "cohcigars:4633:4945": {
@@ -7473,7 +7487,7 @@
           "id": "cohcigars:4634:5086",
           "name": "Vegueros - Centrofinos (4x4 盒)",
           "price": "$ 248.00",
-          "stock": "12",
+          "stock": "10",
           "url": "https://cn.cohcigars.com/cigars-vegueros"
         },
         "cohcigars:463:723": {
@@ -7746,7 +7760,7 @@
           "id": "cohcigars:642:21493",
           "name": "Cohiba - Siglo I A/T (3x2 盒)",
           "price": "$ 165.00",
-          "stock": "63",
+          "stock": "62",
           "url": "https://cn.cohcigars.com/cigars-cohiba"
         },
         "cohcigars:642:756": {
@@ -8110,7 +8124,7 @@
           "id": "cohcigars:8807:9440",
           "name": "Cohiba - 5 Pack- Piramides Extra A/T (10 盒)",
           "price": "$ 3800.00",
-          "stock": "47",
+          "stock": "46",
           "url": "https://cn.cohcigars.com/cigars-cohiba"
         },
         "cohcigars:8822:19989": {
@@ -8131,7 +8145,7 @@
           "id": "cohcigars:8963:15587",
           "name": "Vegueros - Centrogordos (4x4 盒)",
           "price": "$ 265.00",
-          "stock": "16",
+          "stock": "15",
           "url": "https://cn.cohcigars.com/cigars-vegueros"
         },
         "cohcigars:908:17330": {
@@ -9586,7 +9600,7 @@
           "url": "https://www.ihavanas.com/details.php?ptype=cigars&pid=Partagas"
         }
       },
-      "last_checked": "2026-12-18T05:55:24+00:00",
+      "last_checked": "2026-12-18T08:25:16+00:00",
       "last_count": 179,
       "last_error": null,
       "previous": {
