@@ -461,7 +461,7 @@
           "id": "cohcigars:12:19",
           "name": "Montecristo - No.2 (25 盒)",
           "price": "$ 980.00",
-          "stock": "20",
+          "stock": "18",
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         },
         "cohcigars:12:27": {
@@ -1252,7 +1252,7 @@
           "id": "cohcigars:21281:22027",
           "name": "Ramon Allones - Absolutos EL 2024 (20 盒)",
           "price": "$ 1250.00",
-          "stock": "11",
+          "stock": "10",
           "url": "https://cn.cohcigars.com/cigars-ramon-allones"
         },
         "cohcigars:21282:22028": {
@@ -1756,7 +1756,7 @@
           "id": "cohcigars:2376:25889",
           "name": "Quintero Y Hermano - Tubulares A/T (3x3 盒)",
           "price": "$ 79.00",
-          "stock": "110",
+          "stock": "109",
           "url": "https://cn.cohcigars.com/cigars-quintero-y-hermano"
         },
         "cohcigars:2379:2652": {
@@ -2001,7 +2001,7 @@
           "id": "cohcigars:25142:26026",
           "name": "Trinidad - Villa LCDH (12 盒)",
           "price": "$ 1290.00",
-          "stock": "9",
+          "stock": "8",
           "url": "https://cn.cohcigars.com/cigars-trinidad"
         },
         "cohcigars:25144:26028": {
@@ -2113,7 +2113,7 @@
           "id": "cohcigars:259:20142",
           "name": "Jose L. Piedra - Conservas (12 盒)",
           "price": "$ 99.00",
-          "stock": "39",
+          "stock": "37",
           "url": "https://cn.cohcigars.com/cigars-jose-l.-piedra"
         },
         "cohcigars:259:369": {
@@ -2309,7 +2309,7 @@
           "id": "cohcigars:265:23684",
           "name": "Romeo Y Julieta - Churchills A/T (20x5 盒)",
           "price": "$ 109.00",
-          "stock": "54",
+          "stock": "53",
           "url": "https://cn.cohcigars.com/cigars-romeo-y-julieta"
         },
         "cohcigars:2661:2968": {
@@ -2449,7 +2449,7 @@
           "id": "cohcigars:271:387",
           "name": "Quintero Y Hermano - Panetelas (25 盒)",
           "price": "$ 150.00",
-          "stock": "8",
+          "stock": "7",
           "url": "https://cn.cohcigars.com/cigars-quintero-y-hermano"
         },
         "cohcigars:27373:28278": {
@@ -3968,7 +3968,7 @@
           "id": "cohcigars:5774:6238",
           "name": "Jose L. Piedra - Petit Caballeros (12 盒)",
           "price": "$ 99.00",
-          "stock": "98",
+          "stock": "97",
           "url": "https://cn.cohcigars.com/cigars-jose-l.-piedra"
         },
         "cohcigars:577:730": {
@@ -4458,7 +4458,7 @@
           "id": "cohcigars:8959:9602",
           "name": "Rafael Gonzalez - Coronas de Lonsdales (10 盒)",
           "price": "$ 195.00",
-          "stock": "19",
+          "stock": "18",
           "url": "https://cn.cohcigars.com/cigars-rafael-gonzalez"
         },
         "cohcigars:8963:15587": {
@@ -4770,7 +4770,7 @@
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         }
       },
-      "last_checked": "2026-12-19T08:01:18+00:00",
+      "last_checked": "2026-12-19T12:47:22+00:00",
       "last_count": 513,
       "last_error": null,
       "previous": {
@@ -5093,7 +5093,7 @@
           "id": "cohcigars:12:19",
           "name": "Montecristo - No.2 (25 盒)",
           "price": "$ 980.00",
-          "stock": "20",
+          "stock": "18",
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         },
         "cohcigars:13022:13682": {
@@ -5702,7 +5702,7 @@
           "id": "cohcigars:21281:22027",
           "name": "Ramon Allones - Absolutos EL 2024 (20 盒)",
           "price": "$ 1250.00",
-          "stock": "11",
+          "stock": "10",
           "url": "https://cn.cohcigars.com/cigars-ramon-allones"
         },
         "cohcigars:21282:22028": {
@@ -6122,7 +6122,7 @@
           "id": "cohcigars:2376:25889",
           "name": "Quintero Y Hermano - Tubulares A/T (3x3 盒)",
           "price": "$ 79.00",
-          "stock": "110",
+          "stock": "109",
           "url": "https://cn.cohcigars.com/cigars-quintero-y-hermano"
         },
         "cohcigars:2379:2652": {
@@ -6325,7 +6325,7 @@
           "id": "cohcigars:25142:26026",
           "name": "Trinidad - Villa LCDH (12 盒)",
           "price": "$ 1290.00",
-          "stock": "9",
+          "stock": "8",
           "url": "https://cn.cohcigars.com/cigars-trinidad"
         },
         "cohcigars:25144:26028": {
@@ -6423,7 +6423,7 @@
           "id": "cohcigars:259:20142",
           "name": "Jose L. Piedra - Conservas (12 盒)",
           "price": "$ 99.00",
-          "stock": "39",
+          "stock": "37",
           "url": "https://cn.cohcigars.com/cigars-jose-l.-piedra"
         },
         "cohcigars:26206:27104": {
@@ -6514,7 +6514,7 @@
           "id": "cohcigars:265:23684",
           "name": "Romeo Y Julieta - Churchills A/T (20x5 盒)",
           "price": "$ 109.00",
-          "stock": "54",
+          "stock": "53",
           "url": "https://cn.cohcigars.com/cigars-romeo-y-julieta"
         },
         "cohcigars:266:23686": {
@@ -6605,7 +6605,7 @@
           "id": "cohcigars:271:387",
           "name": "Quintero Y Hermano - Panetelas (25 盒)",
           "price": "$ 150.00",
-          "stock": "8",
+          "stock": "7",
           "url": "https://cn.cohcigars.com/cigars-quintero-y-hermano"
         },
         "cohcigars:27373:28278": {
@@ -7711,7 +7711,7 @@
           "id": "cohcigars:5774:6238",
           "name": "Jose L. Piedra - Petit Caballeros (12 盒)",
           "price": "$ 99.00",
-          "stock": "98",
+          "stock": "97",
           "url": "https://cn.cohcigars.com/cigars-jose-l.-piedra"
         },
         "cohcigars:58:94": {
@@ -8138,7 +8138,7 @@
           "id": "cohcigars:8959:9602",
           "name": "Rafael Gonzalez - Coronas de Lonsdales (10 盒)",
           "price": "$ 195.00",
-          "stock": "19",
+          "stock": "18",
           "url": "https://cn.cohcigars.com/cigars-rafael-gonzalez"
         },
         "cohcigars:8963:15587": {
@@ -9600,7 +9600,7 @@
           "url": "https://www.ihavanas.com/details.php?ptype=cigars&pid=Partagas"
         }
       },
-      "last_checked": "2026-12-19T08:00:58+00:00",
+      "last_checked": "2026-12-19T12:47:01+00:00",
       "last_count": 179,
       "last_error": null,
       "previous": {
