@@ -580,7 +580,7 @@
           "id": "cohcigars:142:212",
           "name": "Partagas - Shorts (25 盒)",
           "price": "$ 299.00",
-          "stock": "10",
+          "stock": "9",
           "url": "https://cn.cohcigars.com/cigars-partagas"
         },
         "cohcigars:148:21471": {
@@ -664,7 +664,7 @@
           "id": "cohcigars:1556:17327",
           "name": "Cohiba - Robustos A/T (3 盒)",
           "price": "$ 209.00",
-          "stock": "162",
+          "stock": "161",
           "url": "https://cn.cohcigars.com/cigars-cohiba"
         },
         "cohcigars:1556:1751": {
@@ -1091,7 +1091,7 @@
           "id": "cohcigars:201:21411",
           "name": "Romeo Y Julieta - Romeo No.1 A/T (3 盒)",
           "price": "$ 60.00",
-          "stock": "216",
+          "stock": "215",
           "url": "https://cn.cohcigars.com/cigars-romeo-y-julieta"
         },
         "cohcigars:201:25377": {
@@ -1588,7 +1588,7 @@
           "id": "cohcigars:23336:24163",
           "name": "Singles 6 Stick Min - 1 x Partagas Maduro No.3 (1 盒)",
           "price": "$ 42.00",
-          "stock": "160",
+          "stock": "159",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:23337:24164": {
@@ -2344,7 +2344,7 @@
           "id": "cohcigars:267:23689",
           "name": "Romeo Y Julieta - Petit Royales A/T (25x2 盒)",
           "price": "$ 99.00",
-          "stock": "465",
+          "stock": "463",
           "url": "https://cn.cohcigars.com/cigars-romeo-y-julieta"
         },
         "cohcigars:26868:27771": {
@@ -2498,7 +2498,7 @@
           "id": "cohcigars:27634:28543",
           "name": "Montecristo - 5 Pack- Montecristo Wide Edmundo (5 盒)",
           "price": "$ 145.00",
-          "stock": "81",
+          "stock": "79",
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         },
         "cohcigars:27635:28544": {
@@ -2771,14 +2771,14 @@
           "id": "cohcigars:3033:3341",
           "name": "Singles 6 Stick Min - 1 x Bolivar Belicosos Finos (1 盒)",
           "price": "$ 32.00",
-          "stock": "52",
+          "stock": "51",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:3035:3343": {
           "id": "cohcigars:3035:3343",
           "name": "Singles 6 Stick Min - 1 x Montecristo No.2 (1 盒)",
           "price": "$ 48.00",
-          "stock": "4",
+          "stock": "3",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:3036:3344": {
@@ -2792,7 +2792,7 @@
           "id": "cohcigars:3037:3345",
           "name": "Singles 6 Stick Min - 1 x Partagas Shorts (1 盒)",
           "price": "$ 19.00",
-          "stock": "92",
+          "stock": "90",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:3038:3346": {
@@ -2946,7 +2946,7 @@
           "id": "cohcigars:3068:3376",
           "name": "Singles 6 Stick Min - 1 x Juan Lopez Seleccion No.1 (1 盒)",
           "price": "$ 25.00",
-          "stock": "170",
+          "stock": "164",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:3069:3377": {
@@ -2995,7 +2995,7 @@
           "id": "cohcigars:3077:3384",
           "name": "Singles 6 Stick Min - 1 x Montecristo Especial No.2 (1 盒)",
           "price": "$ 29.00",
-          "stock": "77",
+          "stock": "74",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:3078:3385": {
@@ -3198,14 +3198,14 @@
           "id": "cohcigars:3491:3794",
           "name": "Singles 6 Stick Min - 1 x Hoyo de Monterrey Epicure Especial (1 盒)",
           "price": "$ 35.00",
-          "stock": "190",
+          "stock": "189",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:3492:3795": {
           "id": "cohcigars:3492:3795",
           "name": "Singles 6 Stick Min - 1 x Hoyo de Monterrey Epicure No.2 (1 盒)",
           "price": "$ 29.00",
-          "stock": "129",
+          "stock": "128",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:3493:3796": {
@@ -3611,7 +3611,7 @@
           "id": "cohcigars:4573:4874",
           "name": "Singles 6 Stick Min - 1 x Diplomaticos No.2 (1 盒)",
           "price": "$ 28.00",
-          "stock": "57",
+          "stock": "56",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:4593:4894": {
@@ -3639,7 +3639,7 @@
           "id": "cohcigars:45:69",
           "name": "Cohiba - Siglo I (25 盒)",
           "price": "$ 885.00",
-          "stock": "11",
+          "stock": "10",
           "url": "https://cn.cohcigars.com/cigars-cohiba"
         },
         "cohcigars:4615:4921": {
@@ -3653,7 +3653,7 @@
           "id": "cohcigars:4616:4922",
           "name": "Quai Dorsay - No.52 (10 盒)",
           "price": "$ 295.00",
-          "stock": "84",
+          "stock": "83",
           "url": "https://cn.cohcigars.com/cigars-quai-dorsay"
         },
         "cohcigars:4619:4926": {
@@ -3688,7 +3688,7 @@
           "id": "cohcigars:4634:26412",
           "name": "Vegueros - Centrofinos (4x2 盒)",
           "price": "$ 170.00",
-          "stock": "31",
+          "stock": "30",
           "url": "https://cn.cohcigars.com/cigars-vegueros"
         },
         "cohcigars:4634:4944": {
@@ -3702,7 +3702,7 @@
           "id": "cohcigars:4634:5086",
           "name": "Vegueros - Centrofinos (4x4 盒)",
           "price": "$ 248.00",
-          "stock": "7",
+          "stock": "6",
           "url": "https://cn.cohcigars.com/cigars-vegueros"
         },
         "cohcigars:463:723": {
@@ -3926,7 +3926,7 @@
           "id": "cohcigars:55:5170",
           "name": "Cohiba - Medio Siglo A/T (10x10 盒)",
           "price": "$ 89.00",
-          "stock": "148",
+          "stock": "147",
           "url": "https://cn.cohcigars.com/cigars-cohiba"
         },
         "cohcigars:5772:6235": {
@@ -4164,7 +4164,7 @@
           "id": "cohcigars:7208:7716",
           "name": "Singles 6 Stick Min - 1 x Bolivar Petit Coronas (1 盒)",
           "price": "$ 20.00",
-          "stock": "132",
+          "stock": "131",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:7211:7719": {
@@ -4178,7 +4178,7 @@
           "id": "cohcigars:7212:7720",
           "name": "Singles 6 Stick Min - 1 x Hoyo de Monterrey Epicure No.1 (1 盒)",
           "price": "$ 30.00",
-          "stock": "185",
+          "stock": "182",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:7214:7722": {
@@ -4290,7 +4290,7 @@
           "id": "cohcigars:7660:8176",
           "name": "Singles 6 Stick Min - 1 x Punch 8-9-8 RE Asia Pacifico (1 盒)",
           "price": "$ 72.00",
-          "stock": "178",
+          "stock": "177",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:7663:8179": {
@@ -4458,7 +4458,7 @@
           "id": "cohcigars:8959:9602",
           "name": "Rafael Gonzalez - Coronas de Lonsdales (10 盒)",
           "price": "$ 195.00",
-          "stock": "16",
+          "stock": "15",
           "url": "https://cn.cohcigars.com/cigars-rafael-gonzalez"
         },
         "cohcigars:8963:15587": {
@@ -4770,7 +4770,7 @@
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         }
       },
-      "last_checked": "2026-12-21T23:16:03+00:00",
+      "last_checked": "2026-12-22T06:49:24+00:00",
       "last_count": 513,
       "last_error": null,
       "previous": {
@@ -5170,7 +5170,7 @@
           "id": "cohcigars:142:212",
           "name": "Partagas - Shorts (25 盒)",
           "price": "$ 299.00",
-          "stock": "10",
+          "stock": "9",
           "url": "https://cn.cohcigars.com/cigars-partagas"
         },
         "cohcigars:148:21471": {
@@ -5247,7 +5247,7 @@
           "id": "cohcigars:1556:17327",
           "name": "Cohiba - Robustos A/T (3 盒)",
           "price": "$ 209.00",
-          "stock": "162",
+          "stock": "161",
           "url": "https://cn.cohcigars.com/cigars-cohiba"
         },
         "cohcigars:1556:1751": {
@@ -5569,7 +5569,7 @@
           "id": "cohcigars:201:21411",
           "name": "Romeo Y Julieta - Romeo No.1 A/T (3 盒)",
           "price": "$ 60.00",
-          "stock": "216",
+          "stock": "215",
           "url": "https://cn.cohcigars.com/cigars-romeo-y-julieta"
         },
         "cohcigars:201:25377": {
@@ -6010,7 +6010,7 @@
           "id": "cohcigars:23336:24163",
           "name": "Singles 6 Stick Min - 1 x Partagas Maduro No.3 (1 盒)",
           "price": "$ 42.00",
-          "stock": "160",
+          "stock": "159",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:23337:24164": {
@@ -6535,7 +6535,7 @@
           "id": "cohcigars:267:23689",
           "name": "Romeo Y Julieta - Petit Royales A/T (25x2 盒)",
           "price": "$ 99.00",
-          "stock": "465",
+          "stock": "463",
           "url": "https://cn.cohcigars.com/cigars-romeo-y-julieta"
         },
         "cohcigars:268:384": {
@@ -6647,7 +6647,7 @@
           "id": "cohcigars:27634:28543",
           "name": "Montecristo - 5 Pack- Montecristo Wide Edmundo (5 盒)",
           "price": "$ 145.00",
-          "stock": "81",
+          "stock": "79",
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         },
         "cohcigars:27635:28544": {
@@ -6871,14 +6871,14 @@
           "id": "cohcigars:3033:3341",
           "name": "Singles 6 Stick Min - 1 x Bolivar Belicosos Finos (1 盒)",
           "price": "$ 32.00",
-          "stock": "52",
+          "stock": "51",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:3035:3343": {
           "id": "cohcigars:3035:3343",
           "name": "Singles 6 Stick Min - 1 x Montecristo No.2 (1 盒)",
           "price": "$ 48.00",
-          "stock": "4",
+          "stock": "3",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:3036:3344": {
@@ -6892,7 +6892,7 @@
           "id": "cohcigars:3037:3345",
           "name": "Singles 6 Stick Min - 1 x Partagas Shorts (1 盒)",
           "price": "$ 19.00",
-          "stock": "92",
+          "stock": "90",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:3038:3346": {
@@ -7032,7 +7032,7 @@
           "id": "cohcigars:3068:3376",
           "name": "Singles 6 Stick Min - 1 x Juan Lopez Seleccion No.1 (1 盒)",
           "price": "$ 25.00",
-          "stock": "170",
+          "stock": "164",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:3069:3377": {
@@ -7074,7 +7074,7 @@
           "id": "cohcigars:3077:3384",
           "name": "Singles 6 Stick Min - 1 x Montecristo Especial No.2 (1 盒)",
           "price": "$ 29.00",
-          "stock": "77",
+          "stock": "74",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:3078:3385": {
@@ -7186,14 +7186,14 @@
           "id": "cohcigars:3491:3794",
           "name": "Singles 6 Stick Min - 1 x Hoyo de Monterrey Epicure Especial (1 盒)",
           "price": "$ 35.00",
-          "stock": "190",
+          "stock": "189",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:3492:3795": {
           "id": "cohcigars:3492:3795",
           "name": "Singles 6 Stick Min - 1 x Hoyo de Monterrey Epicure No.2 (1 盒)",
           "price": "$ 29.00",
-          "stock": "129",
+          "stock": "128",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:3493:3796": {
@@ -7410,7 +7410,7 @@
           "id": "cohcigars:4573:4874",
           "name": "Singles 6 Stick Min - 1 x Diplomaticos No.2 (1 盒)",
           "price": "$ 28.00",
-          "stock": "57",
+          "stock": "56",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:4593:4894": {
@@ -7431,7 +7431,7 @@
           "id": "cohcigars:45:69",
           "name": "Cohiba - Siglo I (25 盒)",
           "price": "$ 885.00",
-          "stock": "11",
+          "stock": "10",
           "url": "https://cn.cohcigars.com/cigars-cohiba"
         },
         "cohcigars:4615:4921": {
@@ -7445,7 +7445,7 @@
           "id": "cohcigars:4616:4922",
           "name": "Quai Dorsay - No.52 (10 盒)",
           "price": "$ 295.00",
-          "stock": "84",
+          "stock": "83",
           "url": "https://cn.cohcigars.com/cigars-quai-dorsay"
         },
         "cohcigars:4619:4926": {
@@ -7480,14 +7480,14 @@
           "id": "cohcigars:4634:26412",
           "name": "Vegueros - Centrofinos (4x2 盒)",
           "price": "$ 170.00",
-          "stock": "31",
+          "stock": "30",
           "url": "https://cn.cohcigars.com/cigars-vegueros"
         },
         "cohcigars:4634:5086": {
           "id": "cohcigars:4634:5086",
           "name": "Vegueros - Centrofinos (4x4 盒)",
           "price": "$ 248.00",
-          "stock": "7",
+          "stock": "6",
           "url": "https://cn.cohcigars.com/cigars-vegueros"
         },
         "cohcigars:463:723": {
@@ -7690,7 +7690,7 @@
           "id": "cohcigars:55:5170",
           "name": "Cohiba - Medio Siglo A/T (10x10 盒)",
           "price": "$ 89.00",
-          "stock": "148",
+          "stock": "147",
           "url": "https://cn.cohcigars.com/cigars-cohiba"
         },
         "cohcigars:5772:6235": {
@@ -7886,7 +7886,7 @@
           "id": "cohcigars:7208:7716",
           "name": "Singles 6 Stick Min - 1 x Bolivar Petit Coronas (1 盒)",
           "price": "$ 20.00",
-          "stock": "132",
+          "stock": "131",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:7211:7719": {
@@ -7900,7 +7900,7 @@
           "id": "cohcigars:7212:7720",
           "name": "Singles 6 Stick Min - 1 x Hoyo de Monterrey Epicure No.1 (1 盒)",
           "price": "$ 30.00",
-          "stock": "185",
+          "stock": "182",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:7218:7726": {
@@ -7991,7 +7991,7 @@
           "id": "cohcigars:7660:8176",
           "name": "Singles 6 Stick Min - 1 x Punch 8-9-8 RE Asia Pacifico (1 盒)",
           "price": "$ 72.00",
-          "stock": "178",
+          "stock": "177",
           "url": "https://cn.cohcigars.com/cigars-singles-6-stick-min"
         },
         "cohcigars:7663:8179": {
@@ -8138,7 +8138,7 @@
           "id": "cohcigars:8959:9602",
           "name": "Rafael Gonzalez - Coronas de Lonsdales (10 盒)",
           "price": "$ 195.00",
-          "stock": "16",
+          "stock": "15",
           "url": "https://cn.cohcigars.com/cigars-rafael-gonzalez"
         },
         "cohcigars:8963:15587": {
@@ -9600,7 +9600,7 @@
           "url": "https://www.ihavanas.com/details.php?ptype=cigars&pid=Partagas"
         }
       },
-      "last_checked": "2026-12-21T23:15:43+00:00",
+      "last_checked": "2026-12-22T06:49:05+00:00",
       "last_count": 178,
       "last_error": null,
       "previous": {
