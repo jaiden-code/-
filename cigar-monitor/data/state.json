@@ -1301,7 +1301,7 @@
           "id": "cohcigars:21860:22614",
           "name": "Cohiba - Vitosos Travel Humidor (6x10 盒)",
           "price": "$ 245.00",
-          "stock": "47",
+          "stock": "46",
           "url": "https://cn.cohcigars.com/cigars-cohiba"
         },
         "cohcigars:21860:24390": {
@@ -4601,6 +4601,13 @@
           "stock": "19",
           "url": "https://cn.cohcigars.com/cigars-partagas"
         },
+        "cohcigars:931:977": {
+          "id": "cohcigars:931:977",
+          "name": "Hoyo de Monterrey - Short Hoyo Piramides EL 2011 (10 盒)",
+          "price": "$ 950.00",
+          "stock": "25",
+          "url": "https://cn.cohcigars.com/cigars-hoyo-de-monterrey"
+        },
         "cohcigars:9327:9971": {
           "id": "cohcigars:9327:9971",
           "name": "Montecristo - 5 Pack- Montecristo Wide Edmundo (5 盒)",
@@ -4770,8 +4777,8 @@
           "url": "https://cn.cohcigars.com/cigars-montecristo"
         }
       },
-      "last_checked": "2026-12-28T06:52:40+00:00",
-      "last_count": 509,
+      "last_checked": "2026-12-28T07:25:54+00:00",
+      "last_count": 510,
       "last_error": null,
       "previous": {
         "cohcigars:1011:1082": {
@@ -5744,7 +5751,7 @@
           "id": "cohcigars:21860:22614",
           "name": "Cohiba - Vitosos Travel Humidor (6x10 盒)",
           "price": "$ 245.00",
-          "stock": "47",
+          "stock": "46",
           "url": "https://cn.cohcigars.com/cigars-cohiba"
         },
         "cohcigars:21860:24390": {
@@ -8225,6 +8232,13 @@
           "stock": "19",
           "url": "https://cn.cohcigars.com/cigars-partagas"
         },
+        "cohcigars:931:977": {
+          "id": "cohcigars:931:977",
+          "name": "Hoyo de Monterrey - Short Hoyo Piramides EL 2011 (10 盒)",
+          "price": "$ 950.00",
+          "stock": "25",
+          "url": "https://cn.cohcigars.com/cigars-hoyo-de-monterrey"
+        },
         "cohcigars:9327:9971": {
           "id": "cohcigars:9327:9971",
           "name": "Montecristo - 5 Pack- Montecristo Wide Edmundo (5 盒)",
@@ -9572,7 +9586,7 @@
           "url": "https://www.ihavanas.com/details.php?ptype=cigars&pid=Partagas"
         }
       },
-      "last_checked": "2026-12-28T06:51:41+00:00",
+      "last_checked": "2026-12-28T07:25:30+00:00",
       "last_count": 178,
       "last_error": null,
       "previous": {
